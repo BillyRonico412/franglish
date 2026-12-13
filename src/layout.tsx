@@ -10,7 +10,7 @@ export const Layout = (
     return <>{props.children}</>
   }
   return (
-    <html>
+    <html class="dark">
       <head>
         <title>Franglish</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
