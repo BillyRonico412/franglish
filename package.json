@@ -5,7 +5,8 @@
     "css": "bun x tailwindcss -i src/css/input.css -o static/output.css --watch",
     "drizzle:studio": "bun x --bun drizzle-kit studio",
     "dev": "concurrently \"bun run app\" \"bun css\" \"bun run drizzle:studio\"",
-    "drizzle:push": "bun x --bun drizzle-kit push",
+    "drizzle:generate": "bun x --bun drizzle-kit generate",
+    "drizzle:migrate": "bun x --bun drizzle-kit migrate",
     "better-auth:generate": "bun x --bun auth@latest generate --output src/db/schema/auth-schema.ts"
   },
   "dependencies": {

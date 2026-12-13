@@ -12,8 +12,9 @@ COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/package.json /app/tsconfig.json /app/drizzle.config.ts ./
 COPY --from=build /app/src ./src
 COPY --from=build /app/static ./static
+COPY --from=build /app/drizzle ./drizzle
 RUN mkdir -p /app/data && chown -R bun:bun /app/data
 USER bun
 VOLUME /app/data
 EXPOSE 8080
-CMD ["sh", "-c", "bun x --bun drizzle-kit push --force && bun run src/main.tsx"]
+CMD ["sh", "-c", "bun x --bun drizzle-kit migrate && bun run src/main.tsx"]
