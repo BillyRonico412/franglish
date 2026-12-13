@@ -1,0 +1,5062 @@
+be	v		be, am, are, been, being, is, was, were
+I	fw		I
+you	fw		you
+the	fw		the
+a	fw		a, an
+to	fw		to
+it	fw		it
+not	fw		not
+that	fw		that, those
+and	fw		and
+of	fw		of
+do	v		do, did, does, doing, done
+have	v		have, had, has, having
+what	fw		what
+we	fw		we
+in	fw		in
+get	v		get, gets, getting, got, gotten
+this	fw		this, these
+my	fw		my, mine
+me	fw		me
+go	v		go, goes, going, gone, went
+oh	u		oh
+can	v		can, could, cannot
+no	fw		no
+on	fw		on
+for	fw		for
+know	v		know, knew, knowing, known, knows
+just	r		just
+your	fw		your
+'s	fw		's, '
+all	fw		all
+so	r		so
+with	fw		with
+he	fw		he
+but	fw		but
+yeah	r		yeah
+well	r		well
+think	v		think, thinking, thinks, thought
+here	r		here
+want	v		want, wanted, wanting, wants
+out	r		out
+about	fw		about
+good	j		good, better, best
+come	v		come, came, comes, coming
+up	r		up
+say	v		say, said, saying, says
+now	r		now
+at	fw		at
+one	m		one, ones
+hey	u		hey
+they	fw		they
+see	v		see, saw, seeing, seen, sees
+if	fw		if
+how	r		how
+like	v		like, liked, likes, liking
+she	fw		she
+look	v		look, looked, looking, looks
+make	v		make, made, makes, making
+right	j		right
+guy	n		guy, guys
+take	v		take, taken, takes, taking, took
+let	v		let, lets, letting
+really	r		really
+okay	r		okay
+her	fw		her
+uh	u		uh, um
+tell	v		tell, telling, tells, told
+him	fw		him
+why	r		why
+there	r		there
+who	fw		who
+time	n		time, times
+thing	n		thing, things
+from	fw		from
+will	v		will, willing, would
+like	r		like
+when	r		when
+as	fw		as
+because	fw		because
+some	fw		some
+our	fw		our
+yes	r		yes
+there	fw		there
+back	r		back
+mean	v		mean, meaning, means, meant
+man	n		man, men
+little	j		little
+give	v		give, gave, given, gives, giving
+his	fw		his
+us	fw		us
+them	fw		them
+need	v		need, needed, needs, needing
+then	r		then
+shall	v		shall, should
+or	fw		or
+talk	v		talk, talked, talking, talks
+okay	j		okay, OK
+something	fw		something
+where	r		where
+great	j		great, greater, greatest
+way	n		way, ways
+never	r		never
+call	v		call, called, calling, calls
+too	r		too
+by	fw		by
+sorry	j		sorry
+over	fw		over
+love	v		love, loved, loves, loving
+wait	v		wait, waited, waiting, waits
+more	fw		more
+down	r		down
+day	n		day, days
+two	m		two, twos
+people	n		people
+God	u		God
+very	r		very
+off	fw		off
+work	v		work, worked, working, works
+thank	v		thank, thanked, thanking, thanks
+big	j		big, bigger, biggest
+try	v		try, tried, tries, trying
+dad	n		dad, dads
+maybe	r		maybe
+feel	v		feel, feeling, feels, felt
+friend	n		friend, friends
+even	r		even
+sure	j		sure, surer, surest
+find	v		find, finding, finds, found
+kid	n		kid, kids
+these	fw		these
+boy	n		boy, boys
+put	v		put, puts, putting
+please	r		please
+happen	v		happen, happened, happening, happens
+much	fw		much
+stop	v		stop, stopped, stopping, stops
+night	n		night, nights
+bad	j		bad, worse, worst
+into	fw		into
+those	fw		those
+any	fw		any
+right	u		right
+first	m		first
+leave	v		leave, leaves, leaving, left
+year	n		year, years
+hear	v		hear, heard, hearing, hears
+right	r		right
+ever	r		ever
+Mr	n		Mr., Messrs.
+again	r		again
+use	v		use, used, uses, using
+mom	n		mom, moms
+may	v		may, might
+hi	u		hi
+life	n		life, lives
+nice	j		nice, nicer, nicest
+new	j		new, newer, newest
+still	r		still
+kind	n		kind, kinds
+anything	fw		anything
+only	r		only
+baby	n		baby, babies
+than	fw		than
+fine	j		fine, finer, finest
+hello	u		hello
+keep	v		keep, keeping, keeps, kept
+girl	n		girl, girls
+help	v		help, helped, helping, helps
+believe	v		believe, believed, believes, believing
+woman	n		woman, women
+lot	n		lot, lots
+play	v		play, played, playing, plays
+ask	v		ask, asked, asking, asks
+start	v		start, started, starting, starts
+home	n		home, homes
+nothing	fw		nothing
+hmm	u		hmm, hm
+their	fw		their, theirs
+meet	v		meet, meeting, meets, met
+huh	u		huh
+show	v		show, showed, showing, shown, shows
+around	fw		around
+guess	v		guess, guessed, guesses, guessing
+old	j		old, older, oldest
+hell	n		hell
+before	fw		before
+always	r		always
+three	m		three, threes
+wow	u		wow
+listen	v		listen, listened, listening, listens
+thanks	u		thanks
+minute	n		minute, minutes
+actually	r		actually
+eat	v		eat, ate, eaten, eating, eats
+place	n		place, places
+live	v		live, lived, lives, living
+away	r		away
+after	fw		after
+bring	v		bring, bringing, brings, brought
+every	fw		every
+everything	fw		everything
+money	n		money
+person	n		person, people, persons
+watch	v		watch, watched, watches, watching
+other	j		other
+remember	v		remember, remembered, remembering, remembers
+house	n		house, houses
+wrong	j		wrong
+kill	v		kill, killed, killing, kills
+school	n		school, schools
+everyone	fw		everyone
+run	v		run, ran, running, runs
+late	j		late, later, latest
+care	v		care, cared, cares, caring
+car	n		car, cars
+move	v		move, moved, moves, moving
+ah	u		ah, aah
+idea	n		idea, ideas
+another	fw		another
+someone	fw		someone
+today	r		today
+turn	v		turn, turned, turning, turns
+real	j		real
+happy	j		happy, happier, happiest
+whole	j		whole
+week	n		week, weeks
+job	n		job, jobs
+fun	n		fun
+problem	n		problem, problems
+break	v		break, breaking, breaks, broke, broken
+world	n		world, worlds
+which	fw		which
+must	v		must
+party	n		party, parties
+buy	v		buy, bought, buying, buys
+through	fw		through
+together	r		together
+room	n		room, rooms
+family	n		family, families
+stay	v		stay, stayed, staying, stays
+lose	v		lose, loses, losing, lost
+stuff	n		stuff
+son	n		son, sons
+stupid	j		stupid, stupider, stupidest
+name	n		name, names
+everybody	fw		everybody
+last	v		last, lasted, lasting, lasts
+long	r		long, longer, longest
+tonight	r		tonight
+child	n		child, children
+sit	v		sit, sat, sits, sitting
+course	n		course, courses
+pretty	j		pretty, prettier, prettiest
+hold	v		hold, held, holding, holds
+game	n		game, games
+forget	v		forget, forgets, forgetting, forgot, forgotten
+else	r		else
+own	j		own
+five	m		five, fives
+second	m		second
+doctor	n		doctor, doctors
+dollar	n		dollar, dollars
+enough	fw		enough
+dog	n		dog, dogs
+funny	j		funny, funnier, funniest
+wear	v		wear, wearing, wears, wore, worn
+die	v		die, died, dies, dying
+sir	n		sir, sirs
+hard	j		hard, harder, hardest
+honey	n		honey
+sound	v		sound, sounded, sounding, sounds
+sex	n		sex, sexes
+hate	v		hate, hated, hates, hating
+suppose	v		suppose, supposed, supposes, supposing
+God	K		God
+head	n		head, heads
+understand	v		understand, understanding, understands, understood
+whoa	u		whoa
+movie	n		movie, movies
+worry	v		worry, worried, worries, worrying
+cool	j		cool, cooler, coolest
+marry	v		marry, married, marries, marrying
+miss	v		miss, missed, misses, missing
+pay	v		pay, paid, paying, pays
+hour	n		hour, hours
+crazy	j		crazy, crazier, craziest
+change	v		change, changed, changes, changing
+hot	j		hot, hotter, hottest
+most	fw		most
+excuse	v		excuse, excused, excuses, excusing
+mother	n		mother, mothers
+check	v		check, checked, checking, checks
+pick	v		pick, picked, picking, picks
+word	n		word, words
+same	j		same, sameness
+yourself	fw		yourself, yourselves
+ready	j		ready, readier, readiest
+seem	v		seem, seemed, seeming, seems
+win	v		win, winning, wins, won
+walk	v		walk, walked, walking, walks
+father	n		father, fathers
+story	n		story, stories
+already	r		already
+hope	v		hope, hoped, hopes, hoping
+part	n		part, parts
+open	v		open, opened, opening, opens
+lady	n		lady, ladies
+read	v		read, reading, reads
+drink	v		drink, drank, drinking, drinks, drunk
+sleep	v		sleep, sleeping, sleeps, slept
+number	n		number, numbers
+write	v		write, writes, writing, written, wrote
+morning	n		morning, mornings
+tomorrow	n		tomorrow, tomorrows
+next	j		next
+phone	n		phone, phones, telephone, telephones
+four	m		four, fours
+last	m		last
+once	r		once
+somebody	fw		somebody
+probably	r		probably
+without	fw		without
+many	fw		many
+such	fw		such
+eye	n		eye, eyes
+drive	v		drive, driven, drives, driving, drove
+wife	n		wife, wives
+book	n		book, books
+hang	v		hang, hanged, hanging, hangs, hung
+since	fw		since
+throw	v		throw, threw, throwing, thrown, throws
+name	v		name, named, naming, names
+dead	j		dead
+stand	v		stand, standing, stands, stood
+myself	fw		myself
+aw	u		aw
+dinner	n		dinner, dinners
+anyone	fw		anyone
+hand	n		hand, hands
+each	fw		each
+anyway	r		anyway
+television	n		television, televisions
+learn	v		learn, learned, learning, learns
+shut	v		shut, shuts, shutting
+town	n		town, towns
+beautiful	j		beautiful
+both	fw		both
+date	n		date, dates
+spend	v		spend, spending, spends, spent
+office	n		office, offices
+hit	v		hit, hits, hitting
+yet	fw		yet
+save	v		save, saved, saves, saving
+true	j		true, truer, truest
+sweet	j		sweet, sweeter, sweetest
+until	fw		until
+food	n		food, foods
+while	fw		while
+send	v		send, sending, sends, sent
+high	j		high, higher, highest
+anymore	r		anymore
+also	r		also
+news	n		news
+Christmas	K		Christmas
+ten	m		ten
+ass	n		ass, asses
+business	n		business, businesses
+only	j		only
+couple	n		couple, couples
+totally	r		totally
+door	n		door, doors
+gay	j		gay, gayer, gayest
+exactly	r		exactly
+parent	n		parent, parents
+few	fw		few, fewer, fewest
+month	n		month, months
+easy	j		easy, easier, easiest
+deal	n		deal, deals
+ow	u		ow, ouch, yow
+hurt	v		hurt, hurting, hurts
+nobody	fw		nobody
+OK	r		OK
+perfect	j		perfect
+lie	v		lie, lay, lied, lies, lying
+free	j		free, freer, freest
+young	j		young, younger, youngest
+weird	j		weird, weirder, weirdest
+whatever	fw		whatever
+brother	n		brother, brothers
+work	n		work, works
+kid	v		kid, kids, kidding, kidded
+ago	r		ago
+end	v		end, ended, ending, ends
+other	n		other, others
+ball	n		ball, balls
+finally	r		finally
+line	n		line, lines
+its	fw		its
+ha	u		ha, hah
+important	j		important
+fall	v		fall, fallen, falling, falls, fell
+heart	n		heart, hearts
+long	j		long, longer, longest
+fat	j		fat, fatter, fattest
+class	n		class, classes
+shoot	v		shoot, shooting, shoots, shot
+picture	n		picture, pictures
+sell	v		sell, sells, selling, sold
+side	n		side, sides
+wish	v		wish, wished, wishes, wishing
+love	n		love, loves
+mind	n		mind, minds
+hair	n		hair, hairs
+cut	v		cut, cuts, cutting
+wedding	n		wedding, weddings
+reason	n		reason, reasons
+become	v		become, became, becomes, becoming
+least	fw		least
+look	n		look, looked, looking, looks
+bite	v		bite, bites, biting, bit, bitten
+fuck	v		fuck, fucked, fucking, fucks
+under	fw		under
+bed	n		bed, beds
+paper	n		paper, papers
+different	j		different
+catch	v		catch, catches, catching, caught
+mine	fw		mine
+six	m		six
+set	v		set, sets, setting
+face	n		face, faces
+speak	v		speak, speaks, speaking, spoke, spoken
+suck	v		suck, sucks, sucking, sucked
+sometimes	r		sometimes
+city	n		city, cities
+special	j		special
+stick	v		stick, sticks, sticking, stuck
+question	n		question, questions
+dude	n		dude, dudes
+realize	v		realize, realized, realizes, realizing
+birthday	n		birthday, birthdays
+point	n		point, points
+enjoy	v		enjoy, enjoyed, enjoying, enjoys
+fact	n		fact, facts
+dance	v		dance, danced, dances, dancing
+soon	r		soon
+bar	n		bar, bars
+wonder	v		wonder, wondered, wondering, wonders
+joke	n		joke, jokes
+relationship	n		relationship, relationships
+chance	n		chance, chances
+black	j		black, blacker, blackest
+almost	r		almost
+fight	v		fight, fights, fighting, fought
+card	n		card, cards
+song	n		song, songs
+little	fw		little
+bye	u		bye, bye
+coffee	n		coffee, coffees
+awesome	j		awesome
+sick	j		sick, sicker, sickest
+apartment	n		apartment, apartments
+sorry	u		sorry
+back	n		back, backs
+figure	v		figure, figured, figures, figuring
+pull	v		pull, pulled, pulling, pulls
+box	n		box, boxes
+dream	n		dream, dreams
+water	n		water, waters
+decide	v		decide, decided, decides, deciding
+store	n		store, stores
+bet	v		bet, bets, betting
+lunch	n		lunch, lunches
+face	v		face, faces, facing, faced
+anybody	fw		anybody
+afraid	j		afraid
+buddy	n		buddy, buddies
+cute	j		cute, cuter, cutest
+close	j		close, closer, closest
+bathroom	n		bathroom, bathrooms
+show	n		show, shows
+mind	v		mind, minded, minding, minds
+steal	v		steal, steals, stealing, stole, stolen
+full	j		full, fuller, fullest
+company	n		company, companies
+front	n		front, fronts
+ahead	r		ahead
+moment	n		moment, moments
+case	n		case, cases
+date	v		date, dated, dates, dating
+though	fw		though, tho
+body	n		body, bodies
+Mrs	n		Mrs., Mmes.
+pants	n		pants
+bitch	n		bitch, bitches
+promise	v		promise, promises, promising, promised
+glad	j		glad, gladder, gladdest
+kiss	v		kiss, kissed, kisses, kissing
+either	fw		either
+fire	v		fire, fires, firing, fired
+grow	v		grow, grows, growing, grew, grown
+build	v		build, builds, building, built
+table	n		table, tables
+ticket	n		ticket, tickets
+matter	v		matter, matters, mattering, mattered
+teach	v		teach, teaches, teaching, taught
+cat	n		cat, cats
+sister	n		sister, sisters
+girlfriend	n		girlfriend, girlfriends
+hat	n		hat, hats
+touch	v		touch, touches, touching, touched
+terrible	j		terrible
+beer	n		beer, beers
+damn	u		damn
+mm-hmm	u		mm-hmm
+club	n		club, clubs
+amaze	v		amaze, amazes, amazing, amazed
+smell	v		smell, smells, smelling, smelled, smelt
+gift	n		gift, gifts
+serious	j		serious
+plan	v		plan, plans, planning, planned
+street	n		street, streets
+team	n		team, teams
+order	v		order, orders, ordering, ordered
+cry	v		cry, cries, crying, cried
+zero	m		zero
+drop	v		drop, drops, dropping, dropped
+act	v		act, acts, acting, acted
+alone	j		alone
+seat	n		seat, seats
+eh	u		eh
+between	fw		between
+eight	m		eight
+twenty	m		twenty
+foot	n		foot, feet
+seven	m		seven
+finish	v		finish, finishes, finishing, finished
+gentleman	n		gentleman, gentlemen
+hand	v		hand, hands, handing, handed
+point	v		point, points, pointing, pointed
+blow	v		blow, blows, blowing, blew, blown
+small	j		small, smaller, smallest
+trouble	n		trouble, troubles
+sweetie	n		sweetie, sweeties
+sing	v		sing, sings, singing, sang, sung
+pass	v		pass, passes, passing, passed
+beat	v		beat, beats, beating, beaten
+piece	n		piece, pieces
+shoe	n		shoe, shoes
+welcome	j		welcome
+god	n		god, gods
+white	j		white, whiter, whitest
+kick	v		kick, kicks, kicking, kicked
+bag	n		bag, bags
+fire	n		fire, fires
+early	j		early, earlier, earliest
+excite	v		excite, excites, exciting, excited
+wonderful	j		wonderful
+seriously	r		seriously
+country	n		country, countries
+mouth	n		mouth, mouths
+question	v		question, questions, questioning, questioned
+dear	j		dear, dearer, dearest
+quite	r		quite
+smart	j		smart, smarter, smartest
+husband	n		husband, husbands
+shh	u		shh, sh, shhh
+invite	v		invite, invites, inviting, invited
+rest	n		rest, rests
+yours	fw		yours
+behind	fw		behind
+key	n		key, keys
+end	n		end, ends
+dress	v		dress, dresses, dressing, dressed
+red	j		red, redder, reddest
+laugh	v		laugh, laughs, laughing, laughed
+help	n		help
+agree	v		agree, agrees, agreeing, agreed
+machine	n		machine, machines
+yep	r		yep
+return	v		return, returns, returning, returned
+space	n		space, spaces
+mad	j		mad, madder, maddest
+truth	n		truth, truths
+ice	n		ice, ices
+follow	v		follow, follows, following, followed
+outside	fw		outside
+idiot	n		idiot, idiots
+rule	n		rule, rules
+absolutely	r		absolutely
+next	r		next
+against	fw		against
+American	K		American, Americans
+need	n		need, needs
+scare	v		scare, scares, scaring, scared
+notice	v		notice, notices, noticing, noticed
+chicken	n		chicken, chickens
+ride	v		ride, rides, riding, rode, ridden
+music	n		music
+join	v		join, joins, joining, joined
+next	fw		next
+good-bye	u		good-bye, goodbye
+ruin	v		ruin, ruins, ruining, ruined
+war	n		war, wars
+screw	v		screw, screws, screwing, screwed
+light	n		light, lights
+along	fw		along
+poor	j		poor, poorer, poorest
+sense	n		sense, senses
+able	j		able, abler, ablest
+matter	n		matter, matters
+secret	n		secret, secrets
+fly	v		fly, flies, flying, flew, flown
+top	n		top, tops
+sure	r		sure
+fair	j		fair, fairer, fairest
+relax	v		relax, relaxes, relaxing, relaxed
+boyfriend	n		boyfriend, boyfriends
+plan	n		plan, plans
+mistake	n		mistake, mistakes
+luck	n		luck
+group	n		group, groups
+daughter	n		daughter, daughterly, daughters
+college	n		college, colleges
+president	n		president, presidents
+far	r		far, farther, further, farthest, furthest
+sign	v		sign, signs, signing, signed
+close	v		close, closes, closing, closed
+message	n		message, messages
+freak	v		freak, freaks, freaking, freaked
+fault	n		fault, faulted, faulting, faultless, faultlessly, faultlessness, faults
+quick	j		quick, quicker, quickest
+till	fw		till
+except	fw		except
+single	j		single
+shirt	n		shirt, shirts
+choice	n		choice, choices
+attention	n		attention
+power	n		power, powers
+quit	v		quit, quits, quitting, quitted
+answer	n		answer, answers
+trust	v		trust, trusts, trusting, trusted
+fifty	m		fifty, fifties
+leg	n		leg, legs
+wake	v		wake, wakes, waking, waked, woke, woken
+human	j		human
+star	n		star, stars
+student	n		student, students
+air	n		air, airs
+chair	n		chair, chairs
+gun	n		gun, guns
+begin	v		begin, begins, beginning, began, begun
+death	n		death, deaths
+tree	n		tree, trees
+boss	n		boss, bosses
+while	n		while, whiles
+present	n		present, presents
+instead	r		instead
+lucky	j		lucky, luckier, luckiest
+safe	j		safe, safer, safest
+cold	j		cold, colder, coldest
+ahh	u		ahh
+explain	v		explain, explains, explaining, explained
+video	n		video, videos
+brain	n		brain, brains
+completely	r		completely
+voice	n		voice, voices
+cake	n		cake, cakes
+drink	n		drink, drinks
+trip	n		trip, trips
+monkey	n		monkey, monkeys
+hundred	m		hundred, hundreds
+fix	v		fix, fixes, fixing, fixed
+entire	j		entire
+expect	v		expect, expected, expecting, expects
+million	m		million, millions
+allow	v		allow, allows, allowing, allowed
+forever	r		forever
+ugh	u		ugh
+hide	v		hide, hides, hiding, hid, hidden
+huge	j		huge, huger, hugest
+interesting	j		interesting
+fight	n		fight, fights
+roll	v		roll, rolls, rolling, rolled
+clothes	n		clothes
+fast	r		fast, faster, fastest
+grab	v		grab, grabs, grabbing, grabbed
+teacher	n		teacher, teachers
+crap	n		crap, craps
+animal	n		animal, animals
+burn	v		burn, burns, burning, burned, burnt
+tough	j		tough, tougher, toughest
+restaurant	n		restaurant, restaurants
+sort	n		sort, sorts
+tooth	n		tooth, teeth
+marriage	n		marriage, marriages
+proud	j		proud, prouder, proudest
+uncle	n		uncle, uncles
+push	v		push, pushes, pushing, pushed
+butt	n		butt, butts
+offer	v		offer, offers, offering, offered
+lord	n		lord, lords
+unless	fw		unless
+feeling	n		feeling, feelings
+suit	n		suit, suits
+uh-huh	u		uh-huh
+floor	n		floor, floors
+cream	n		cream, creams
+favorite	j		favorite
+naked	j		naked
+list	n		list, lists
+ring	n		ring, rings
+clean	v		clean, cleans, cleaning, cleaned
+apologize	v		apologize, apologizing, apologizes, apologized
+clear	j		clear, clearer, clearest
+Earth	K		Earth, earth
+share	v		share, shares, sharing, shared
+fill	v		fill, fills, filling, filled
+cool	u		cool
+pizza	n		pizza, pizzas
+ridiculous	j		ridiculous
+alive	j		alive
+pretend	v		pretend, pretends, pretending, pretended
+hospital	n		hospital, hospitals
+sad	j		sad, sadder, saddest
+bunch	n		bunch, bunches
+half	fw		half
+police	n		police
+fish	n		fish, fishes
+window	n		window, windows
+busy	j		busy, busier, busiest
+sign	n		sign, signs
+call	n		call, calls
+pie	n		pie, pies
+answer	v		answer, answers, answering, answered
+raise	v		raise, raises, raising, raised
+somewhere	r		somewhere
+sandwich	n		sandwich, sandwiches
+thirty	m		thirty, thirties
+sale	n		sale, sales
+choose	v		choose, chooses, choosing, chose, chosen
+definitely	r		definitely
+swear	v		swear, swears, swearing, swore, sworn
+pretty	r		pretty
+boat	n		boat, boats
+tired	j		tired
+ho	u		ho
+upset	j		upset
+less	fw		less
+nine	m		nine, nines
+thousand	m		thousand, thousands
+smoke	v		smoke, smokes, smoking, smoked
+embarrass	v		embarrass, embarrasses, embarrassing, embarrassed
+band	n		band, bands
+bear	v		bear, bears, bearing, bore, borne, born
+none	fw		none
+Santa	K		Santa
+strong	j		strong, stronger, strongest
+law	n		law, laws
+toilet	n		toilet, toilets
+jump	v		jump, jumps, jumping, jumped
+count	v		count, counts, counting, counted
+egg	n		egg, eggs
+Saturday	K		Saturday, Saturdays
+blue	j		blue, bluer, bluest
+horrible	j		horrible
+shit	n		shit, shits
+favor	n		favor, favors
+handle	v		handle, handles, handling, handled
+wall	n		wall, walls
+art	n		art, arts
+cover	v		cover, covers, covering, covered
+arm	n		arm, arms
+perhaps	r		perhaps
+simple	j		simple, simpler, simplest
+bus	n		bus, buses
+appreciate	v		appreciate, appreciates, appreciating, appreciated
+himself	fw		himself
+surprise	v		surprise, surprises, surprising, surprised
+candy	n		candy, candies
+finger	n		finger, fingers
+worth	j		worth
+state	n		state, states
+possible	j		possible
+rich	j		rich, richer, richest
+short	j		short, shorter, shortest
+king	n		king, kings
+knock	v		knock, knocks, knocking, knocked
+cookie	n		cookie, cookies
+penis	n		penis, penises, penes
+history	n		history, histories
+imagine	v		imagine, imagines, imagining, imagined
+third	m		third, thirds
+blood	n		blood, bloods
+drug	n		drug, drugs
+future	n		future, futures
+prove	v		prove, proves, proving, proved, proven
+surprise	n		surprise, surprises
+alright	r		alright
+captain	n		captain, captains
+evening	n		evening, evenings
+congratulations	u		congratulations
+system	n		system, systems
+record	n		record, records
+age	n		age, ages
+deserve	v		deserve, deserves, deserving, deserved
+normal	j		normal
+yesterday	n		yesterday, yesterdays
+jerk	n		jerk, jerks
+yay	u		yay
+bird	n		bird, birds
+nose	n		nose, noses
+bother	v		bother, bothers, bothering, bothered
+fan	n		fan, fans
+letter	n		letter, letters
+rather	r		rather
+head	v		head, heads, heading, headed
+interested	j		interested
+owe	v		owe, owes, owing, owed
+pregnant	j		pregnant
+destroy	v		destroy, destroys, destroying, destroyed
+bear	n		bear, bears
+evil	j		evil, eviler, eviller, evilest, evillest
+milk	n		milk, milks
+sport	n		sport, sports
+admit	v		admit, admits, admitting, admitted
+apparently	r		apparently
+conversation	n		conversation, conversations
+obviously	r		obviously
+uh-oh	u		uh-oh
+jacket	n		jacket, jackets
+during	fw		during
+accept	v		accept, accepts, accepting, accepted
+dumb	j		dumb, dumber, dumbest
+bit	n		bit, bits
+consider	v		consider, considers, considering, considered
+mention	v		mention, mentions, mentioning, mentioned
+step	v		step, steps, stepping, stepped
+deal	v		deal, deals, dealing, dealt
+hungry	j		hungry, hungrier, hungriest
+situation	n		situation, situations
+lead	v		lead, leads, leading, leaded, led
+twelve	m		twelve, twelves
+fantastic	j		fantastic
+hole	n		hole, holes
+plus	fw		plus
+note	n		note, notes
+test	n		test, tests
+honest	j		honest, honester, honestest
+character	n		character, characters
+holy	j		holy, holier, holiest
+manager	n		manager, managers
+lesson	n		lesson, lessons
+soul	n		soul, souls
+nope	r		nope
+dark	j		dark, darker, darkest
+difference	n		difference, differences
+wine	n		wine, wines
+road	n		road, roads
+calm	v		calm, calms, calming, calmed
+personal	j		personal
+clown	n		clown, clowns
+computer	n		computer, computers
+horse	n		horse, horses
+gosh	u		gosh
+mayor	n		mayor, mayors
+inside	r		inside
+sexy	j		sexy, sexier, sexiest
+dirty	j		dirty, dirtier, dirtiest
+carry	v		carry, carries, carrying, carried
+professor	n		professor, professors
+usually	r		usually
+bottle	n		bottle, bottles
+cheese	n		cheese, cheeses
+summer	n		summer, summers
+remind	v		remind, reminds, reminding, reminded
+afternoon	n		afternoon, afternoons
+pee	v		pee, pees, peeing, peed
+across	fw		across
+angry	j		angry, angrier, angriest
+fella	n		fella, fellas
+film	n		film, films
+reach	v		reach, reaches, reaching, reached
+shower	n		shower, showers
+cup	n		cup, cups
+lawyer	n		lawyer, lawyers
+camera	n		camera, cameras
+pain	n		pain, pains
+hurry	v		hurry, hurries, hurrying, hurried
+desk	n		desk, desks
+monster	n		monster, monsters
+certainly	r		certainly
+cop	n		cop, cops
+credit	n		credit, credits
+prepare	v		prepare, prepares, preparing, prepared
+anywhere	r		anywhere
+breakfast	n		breakfast, breakfasts
+bastard	n		bastard, bastards
+damn	j		damn
+church	n		church, churches
+hire	v		hire, hires, hiring, hired
+decision	n		decision, decisions
+Miss	n		miss, misses
+pig	n		pig, pigs
+loser	n		loser, losers
+robot	n		robot, robots
+deep	j		deep, deeper, deepest
+park	n		park, parks
+chocolate	n		chocolate, chocolates
+service	n		service, services
+Jew	K		Jew
+tape	n		tape, tapes
+kitchen	n		kitchen, kitchens
+half	m		half, halves
+rid	v		rid, rids, riddings, ridded
+grandpa	n		grandpa, grandpas
+hero	n		hero, heroes
+shot	n		shot, shots
+spot	n		spot, spots
+folks	n		folks
+yell	v		yell, yells, yelling, yelled
+awful	j		awful, awfuller, awfullest
+scene	n		scene, scenes
+trick	n		trick, tricks
+asshole	n		asshole, assholes
+issue	n		issue, issues
+lovely	j		lovely, lovelier, loveliest
+visit	v		visit, visits, visiting, visited
+honor	n		honor, honors
+clean	j		clean, cleaner, cleanest
+second	n		second, seconds
+chick	n		chick, chicks
+costume	n		costume, costumes
+Friday	K		Friday, Fridays
+hall	n		hall, halls
+Ms	n		Ms, Mss, Mses
+fake	j		fake
+forgive	v		forgive, forgives, forgiving, forgave, forgiven
+grade	n		grade, grades
+fifteen	m		fifteen, fifteens
+ought	v		ought
+cheat	v		cheat, cheats, cheating, cheated
+Chinese	K		Chinese
+crap	u		crap, craps, crapping, crapped
+create	v		create, creates, creating, created
+comfortable	j		comfortable
+hotel	n		hotel, hotels
+magazine	n		magazine, magazines
+settle	v		settle, settles, settling, settled
+accident	n		accident, accidents
+boob	n		boob, boobs
+excellent	j		excellent
+neighbor	n		neighbor, neighbors
+train	n		train, trains
+board	n		board, boards
+pop	v		pop, pops, popping, popped
+spirit	n		spirit, spirits
+cow	n		cow, cows
+building	n		building, buildings
+ear	n		ear, ears
+giant	j		giant, giants
+ugly	j		ugly, uglier, ugliest
+toy	n		toy, toys
+cancel	v		cancel, cancels, canceling, canceled
+Internet	K		Internet, Net
+strange	j		strange, stranger, strangest
+aunt	n		aunt, aunts
+island	n		island, islands
+extra	j		extra
+fit	v		fit, fits, fitting, fitted
+rock	n		rock, rocks
+step	n		step, steps
+action	n		action, actions
+bill	n		bill, bills
+field	n		field, fields
+kiss	n		kiss, kisses
+fresh	j		fresh, fresher, freshest
+level	n		level, levels
+cost	v		cost, costs, costing, costed
+size	n		size, sizes
+cell	n		cell, cells
+serve	v		serve, serves, serving, served
+shake	v		shake, shakes, shaking, shook, shaken
+neck	n		neck, necks
+bowl	n		bowl, bowls
+control	n		control, controls
+loud	j		loud, louder, loudest
+bedroom	n		bedroom, bedrooms
+check	n		check, checks
+heaven	n		heaven, heavens
+right	n		right, rights
+commercial	n		commercial, commercials
+draw	v		draw, draws, drawing, drew, drawn
+guest	n		guest, guests
+insane	j		insane, insaner, insanest
+fail	v		fail, fails, failing, failed
+cook	v		cook, cooks, cooking, cooked
+pleasure	n		pleasure, pleasures
+truck	n		truck, trucks
+science	n		science, sciences
+careful	j		careful
+nervous	j		nervous
+although	fw		although, altho
+gas	n		gas, gases, gasses
+partner	n		partner, partners
+ew	u		ew, eww
+scream	v		scream, screams, screaming, screamed
+pool	n		pool, pools
+appear	v		appear, appears, appearing, appeared
+clearly	r		clearly
+silly	j		silly, sillier, silliest
+feed	v		feed, feeds, feeding, fed
+charge	n		charge, charges
+neither	fw		neither
+wash	v		wash, washes, washing, washed
+stink	v		stink, stinks, stinking, stank, stunk
+magic	j		magic
+plane	n		plane, planes
+tiny	j		tiny, tinier, tiniest
+prison	n		prison, prisons
+cause	v		cause, causes, causing, caused
+photo	n		photo, photos, photograph, photographs
+public	j		public
+button	n		button, buttons
+flower	n		flower, flowers
+memory	n		memory, memories
+own	v		own, owns, owning, owned
+fast	j		fast, faster, fastest
+base	v		base, bases, basing, based
+involve	v		involve, involves, involving, involved
+madam	n		madam, madams, mesdames, ma'am
+blame	v		blame, blames, blaming, blamed
+tea	n		tea, teas
+whoo	u		whoo
+bike	n		bike, bikes
+freeze	v		freeze, freezes, freezing, froze, frozen
+sexual	j		sexual
+code	n		code, codes
+celebrate	v		celebrate, celebrates, celebrating, celebrated
+couch	n		couch, couches
+inside	fw		inside
+price	n		price, prices
+assume	v		assume, assumes, assuming, assumed
+delicious	j		delicious
+forty	m		forty, forties
+player	n		player, players
+soup	n		soup, soups
+waste	v		waste, wastes, wasting, wasted
+coat	n		coat, coats
+doll	n		doll, dolls
+security	n		security, securities
+warm	j		warm, warmer, warmest
+football	n		football, footballs
+model	n		model, models
+whose	fw		whose
+besides	fw		besides
+middle	n		middle, middles
+shop	v		shop, shops, shopping, shopped
+garbage	n		garbage
+client	n		client, clients
+ground	n		ground
+lame	j		lame, lamer, lamest
+project	n		project, projects
+dare	v		dare, dares, daring, dared
+shop	n		shop, shops
+episode	n		episode, episodes
+glass	n		glass, glasses
+green	j		green, greener, greenest
+lock	v		lock, locks, locking, locked
+award	n		award, awards
+straight	j		straight, straighter, straightest
+unbelievable	j		unbelievable
+court	n		court, courts
+experience	n		experience, experiences
+final	j		final
+large	j		large, larger, largest
+salad	n		salad, salads
+belong	v		belong, belongs, belonging, belonged
+fuck	n		fuck, fucks
+station	n		station, stations
+area	n		area, areas
+vote	v		vote, votes, voting, voted
+crime	n		crime, crimes
+meat	n		meat, meats
+romantic	j		romantic
+treat	v		treat, treats, treating, treated
+forward	r		forward
+glasses	n		glasses
+lie	n		lie, lies
+taste	v		taste, tastes, tasting, tasted
+weight	n		weight, weights
+mail	n		mail, mails
+cab	n		cab, cabs
+two hundred	m		two hundred
+boring	j		boring
+information	n		information
+total	j		total
+channel	n		channel, channels
+page	n		page, pages
+suddenly	r		suddenly
+sake	n		sake, sakes
+Thanksgiving	K		Thanksgiving, thanksgiving, thanksgivings
+private	j		private
+French	K		French
+winner	n		winner, winners
+past	n		past, pasts
+pen	n		pen, pens
+twice	r		twice
+cousin	n		cousin, cousins
+jealous	j		jealous
+mess	v		mess, messes, messing, messed
+planet	n		planet, planets
+scary	j		scary, scarier, scariest
+universe	n		universe, universes
+upstairs	r		upstairs
+genius	n		genius, geniuses, genii
+dangerous	j		dangerous
+nuts	j		nuts
+ourselves	fw		ourselves
+race	n		race, races
+suggest	v		suggest, suggests, suggesting, suggested
+turn	n		turn, turns
+sea	n		sea, seas
+officer	n		officer, officers
+meal	n		meal, meals
+popular	j		popular
+report	n		report, reports
+welcome	u		welcome
+flight	n		flight, flights
+change	n		change, changes
+driver	n		driver, drivers
+wheel	n		wheel, wheels
+dump	v		dump, dumps, dumping, dumped
+five hundred	m		five hundred
+member	n		member, members
+yo	u		yo
+add	v		add, adds, adding, added
+confuse	v		confuse, confuses, confusing, confused
+form	n		form, forms
+government	n		government, governments
+Sunday	K		Sunday, Sundays
+order	n		order, orders
+continue	v		continue, continues, continuing, continued
+event	n		event, events
+quiet	j		quiet, quieter, quietest
+low	j		low, lower, lowest
+color	n		color, colors
+Jewish	K		Jewish
+nah	u		nah
+breast	n		breast, breasts
+bank	n		bank, banks
+parking	n		parking, parkings
+ride	n		ride, rides
+wild	j		wild, wilder, wildest
+turkey	n		turkey, turkeys
+blah	u		blah
+thought	n		thought, thoughts
+famous	j		famous
+gold	n		gold, golds
+pound	n		pound, pounds
+skin	n		skin, skins
+one hundred	m		one hundred
+rat	n		rat, rats
+switch	v		switch, switches, switching, switched
+tie	n		tie, ties
+career	n		career, careers
+juice	n		juice, juices
+like	fw		like
+protect	v		protect, protects, protecting, protected
+shame	n		shame, shames
+bottom	n		bottom, bottoms
+respect	v		respect, respects, respecting, respected
+underwear	n		underwear, underwears
+Indian	K		Indian
+closet	n		closet, closets
+meeting	n		meeting, meetings
+sun	n		sun, suns
+afford	v		afford, affords, affording, afforded
+bald	j		bald, balder, baldest
+engage	v		engage, engages, engaging, engaged
+plant	n		plant, plants
+towel	n		towel, towels
+mall	n		mall, malls
+regular	j		regular
+bone	n		bone, bones
+dig	v		dig, digs, digging, dug
+fear	n		fear, fears
+cancer	n		cancer, cancers
+discuss	v		discuss, discusses, discussing, discussed
+fancy	j		fancy, fancier, fanciest
+control	v		control, controls, controlling, controlled
+advice	n		advice
+center	n		center, centers
+apple	n		apple, apples
+everywhere	r		everywhere
+holiday	n		holiday, holidays
+cash	n		cash
+common	j		common, commoner, commonest
+crush	n		crush, crushes
+mess	n		mess, messes
+peace	n		peace
+warn	v		warn, warns, warning, warned
+welcome	v		welcome, welcomes, welcoming, welcomed
+adult	n		adult, adults
+noise	n		noise, noises
+rock	v		rock, rocks, rocking, rocked
+super	r		super
+bread	n		bread, breads
+fucking	r		fucking
+porn	n		porn, porns
+three hundred	m		three hundred
+type	n		type, types
+borrow	v		borrow, borrows, borrowing, borrowed
+department	n		department, departments
+plate	n		plate, plates
+breathe	v		breathe, breathes, breathing, breathed
+classic	j		classic
+farm	n		farm, farms
+disgusting	j		disgusting
+tall	j		tall, taller, tallest
+taste	n		taste, tastes
+replace	v		replace, replaces, replacing, replaced
+somehow	r		somehow
+theater	n		theater, theaters
+discover	v		discover, discovers, discovering, discovered
+incredible	j		incredible
+plenty	n		plenty, plenties
+baseball	n		baseball, baseballs
+comedy	n		comedy, comedies
+enter	v		enter, enters, entering, entered
+introduce	v		introduce, introduces, introducing, introduced
+whenever	fw		whenever
+butter	n		butter
+possibly	r		possibly
+sweetheart	n		sweetheart, sweethearts
+jail	n		jail, jails
+season	n		season, seasons
+study	v		study, studies, studying, studied
+miracle	n		miracle, miracles
+complete	j		complete, completer, completest
+golf	n		golf
+hook	v		hook, hooks, hooking, hooked
+perfectly	r		perfectly
+stare	v		stare, stares, staring, stared
+flag	n		flag, flags
+jeez	u		jeez, geez
+roommate	n		roommate, roommates
+ship	n		ship, ships
+wood	n		wood, woods
+actor	n		actor, actors
+break	n		break, breaks
+prize	n		prize, prizes
+thanks	fw		thanks
+corner	n		corner, corners
+fourth	m		fourth, fourths
+sneak	v		sneak, sneaks, sneaking, sneaked, snuck
+piss	v		piss, pisses, pissing, pissed
+pocket	n		pocket, pockets
+tip	n		tip, tips
+alone	r		alone
+lately	r		lately
+queen	n		queen, queens
+tear	v		tear, tears, tearing, tore, torn
+especially	r		especially
+lay	v		lay, lays, laying, laid
+pressure	n		pressure, pressures
+rip	v		rip, rips, ripping, ripped
+assistant	n		assistant, assistants
+camp	n		camp, camps
+judge	n		judge, judges
+North	n		North, north
+often	r		often, oftener, oftenest
+Halloween	K		Halloween, Halloweens
+vacation	n		vacation, vacations
+impossible	j		impossible
+square	n		square, squares
+left	n		left, lefts
+grandma	n		grandma, grandmas
+gross	j		gross, grosser, grossest
+pal	n		pal, pals
+smile	v		smile, smiles, smiling, smiled
+speech	n		speech, speeches
+bust	v		bust, busts, busting, busted
+gee	u		gee
+handsome	j		handsome, handsomer, handsomest
+safety	n		safety, safeties
+test	v		test, tests, testing, tested
+community	n		community, communities
+beach	n		beach, beaches
+gym	n		gym, gyms
+toast	n		toast, toasts
+disease	n		disease, diseases
+paint	v		paint, paints, painting, painted
+themselves	fw		themselves
+Monday	K		Monday, Mondays
+pack	v		pack, packs, packing, packed
+punch	v		punch, punches, punching, punched
+customer	n		customer, customers
+healthy	j		healthy, healthier, healthiest
+invent	v		invent, invents, inventing, invented
+princess	n		princess, princesses
+merry	j		merry, merrier, merriest
+someday	r		someday
+blind	j		blind, blinder, blindest
+certain	r		certain
+solve	v		solve, solves, solving, solved
+study	n		study, studies
+sweater	n		sweater, sweaters
+terrific	j		terrific
+wet	j		wet, wetter, wettest
+attack	n		attack, attacks
+beg	v		beg, begs, begging, begged
+cigarette	n		cigarette, cigaret, cigarettes, cigarets
+sugar	n		sugar, sugars
+uhh	u		uhh
+weekend	n		weekend, weekends
+damn	r		damn
+sock	n		sock, socks, sox
+emergency	n		emergency, emergencies
+mood	n		mood, moods
+peanut	n		peanut, peanuts
+stage	n		stage, stages
+tight	j		tight, tighter, tightest
+gum	n		gum, gums
+moon	n		moon, moons
+nature	n		nature, natures
+program	n		program, programs
+straight	r		straight
+angel	n		angel, angels
+corporate	j		corporate
+damn	v		damn, damns, damning, damned
+exist	v		exist, exists, existing, existed
+ghost	n		ghost, ghosts
+sauce	n		sauce, sauces
+stomach	n		stomach, stomachs
+twenty-five	m		twenty-five
+block	n		block, blocks
+herself	fw		herself
+murder	n		murder, murders
+speed	n		speed, speeds
+Jesus	u		Jesus
+mix	v		mix, mixes, mixing, mixed, mixt
+track	n		track, tracks
+opportunity	n		opportunity, opportunities
+society	n		society, societies
+whoo-hoo	u		whoo-hoo
+upon	fw		upon
+difficult	j		difficult
+killer	n		killer, killers
+lip	n		lip, lips
+market	n		market, markets
+goodness	n		goodness
+pillow	n		pillow, pillows
+tie	v		tie, ties, tying, tied
+arrive	v		arrive, arrives, arriving, arrived
+mountain	n		mountain, mountains
+slip	v		slip, slips, slipping, slipped
+belt	n		belt, belts
+museum	n		museum, museums, musea
+oil	n		oil, oils
+press	v		press, presses, pressing, pressed
+respect	n		respect, respects
+airplane	n		airplane, airplanes
+airport	n		airport, airports
+honestly	r		honestly
+contest	n		contest, contests
+fabulous	j		fabulous
+spell	v		spell, spells, spelling, spelled, spelt
+whoever	fw		whoever, whomever
+bell	n		bell, bells
+friendship	n		friendship, friendships
+national	j		national
+alien	n		alien, aliens
+dream	v		dream, dreams, dreaming, dreamed, dreamt
+fool	n		fool, fools
+past	fw		past
+bless	v		bless, blesses, blessing, blessed, blest
+cartoon	n		cartoon, cartoons
+near	fw		near
+swim	v		swim, swims, swimming, swam, swum
+burger	n		burger, burgers
+fruit	n		fruit, fruits
+roof	n		roof, roofs
+theory	n		theory, theories
+according	fw		according
+guilty	j		guilty, guiltier, guiltiest
+potato	n		potato, potatoes
+dish	n		dish, dishes
+sound	n		sound, sounds
+uncomfortable	j		uncomfortable
+wrap	v		wrap, wraps, wrapping, wrapped, wrapt
+cheap	j		cheap, cheaper, cheapest
+employee	n		employee, employe, employees, employes
+interview	n		interview, interviews
+perform	v		perform, performs, performing, performed
+spring	n		spring, springs
+text	v		text, texts, texting, texted
+tour	n		tour, tours
+treat	n		treat, treats
+awkward	j		awkward, awkwarder, awkwardest
+expensive	j		expensive
+unfortunately	r		unfortunately
+purse	n		purse, purses
+charge	v		charge, charges, charging, charged
+ha-ha	u		ha-ha
+divorce	n		divorce, divorces
+ring	v		ring, rings, ringing, rang, rung
+bra	n		bra, bras
+brown	j		brown, browner, brownest
+duck	n		duck, ducks
+English	K		English
+celebrity	n		celebrity, celebrities
+double	j		double
+period	n		period, periods
+rent	v		rent, rents, renting, rented
+today	n		today
+barely	r		barely
+bye-bye	u		bye-bye
+chip	n		chip, chips
+ignore	v		ignore, ignores, ignoring, ignored
+language	n		language, languages
+laundry	n		laundry, laundries
+social	j		social
+dress	n		dress, dresses
+soft	j		soft, softer, softest
+apology	n		apology, apologies
+concert	n		concert, concerts
+disappoint	v		disappoint, disappoints, disappointing, disappointed
+knife	n		knife, knives
+hilarious	j		hilarious
+judge	v		judge, judges, judging, judged
+blanket	n		blanket, blankets
+comic	j		comic
+leader	n		leader, leaders
+local	j		local
+neighborhood	n		neighborhood, neighborhoods
+trap	v		trap, traps, trapping, trapped
+West	n		West, west
+bury	v		bury, buries, burying, buried
+whore	n		whore, whores
+cross	v		cross, crosses, crossing, crossed
+sheet	n		sheet, sheets
+suffer	v		suffer, suffers, suffering, suffered
+tax	n		tax, taxes
+bath	n		bath, baths
+receive	v		receive, receives, receiving, received
+sometime	r		sometime
+split	v		split, splits, splitting
+soda	n		soda, sodas
+talent	n		talent, talents
+account	n		account, accounts
+convince	v		convince, convinces, convincing, convinced
+dessert	n		dessert, desserts
+purpose	n		purpose, purposes
+report	v		report, reports, reporting, reported
+weak	j		weak, weaker, weakest
+cheer	v		cheer, cheers, cheering, cheered
+move	n		move, moves
+support	v		support, supports, supporting, supported
+research	n		research, researches
+tongue	n		tongue, tongues
+Valentine	K		Valentine, valentine, valentines
+pill	n		pill, pills
+snake	n		snake, snakes
+battle	n		battle, battles
+license	n		license, licenses
+nut	n		nut, nuts
+health	n		health
+natural	j		natural
+gorgeous	j		gorgeous
+steak	n		steak, steaks
+vagina	n		vagina, vaginas, vaginae
+audience	n		audience, audiences
+knee	n		knee, knees
+term	n		term, terms
+dance	n		dance, dances
+score	n		score, scores
+sue	v		sue, sues, suing, sued
+whether	fw		whether
+artist	n		artist, artists
+attack	v		attack, attacks, attacking, attacked
+bang	v		bang, bangs, banging, banged
+bean	n		bean, beans
+onto	fw		onto
+attractive	j		attractive
+breath	n		breath, breaths
+cover	n		cover, covers
+empty	j		empty, emptier, emptiest
+lonely	j		lonely, lonelier, loneliest
+painting	n		painting, paintings
+truly	r		truly
+army	n		army, armies
+avoid	v		avoid, avoids, avoiding, avoided
+gang	n		gang, gangs
+land	v		land, lands, landing, landed
+nerd	n		nerd, nerds
+others	fw		others
+slap	v		slap, slaps, slapping, slapped
+when	fw		when
+appointment	n		appointment, appointments
+dick	n		dick, dicks
+lesbian	n		lesbian, lesbians
+outfit	n		outfit, outfits
+adventure	n		adventure, adventures
+devil	n		devil, devils
+liar	n		liar, liars
+nurse	n		nurse, nurses
+pot	n		pot, pots
+responsible	j		responsible
+salesman	n		salesman, salesmen
+slow	j		slow, slower, slowest
+smile	n		smile, smiles
+wallet	n		wallet, wallets
+commit	v		commit, commits, committing, committed
+example	n		example, examples
+fake	v		fake, fakes, faking, faked
+obvious	j		obvious
+pirate	n		pirate, pirates
+radio	n		radio, radios
+chase	v		chase, chases, chasing, chased
+due	j		due
+familiar	j		familiar
+homework	n		homework
+birth	n		birth, births
+Canadian	K		Canadian
+favorite	n		favorite, favorites
+prefer	v		prefer, prefers, preferring, preferred
+rub	v		rub, rubs, rubbing, rubbed
+sky	n		sky, skies
+basically	r		basically
+coach	n		coach, coaches
+deliver	v		deliver, delivers, delivering, delivered
+laboratory	n		lab, labs, laboratory, laboratories
+address	n		address, addresses
+lift	v		lift, lifts, lifting, lifted
+concern	v		concern, concerns, concerning, concerned
+eleven	m		eleven, elevens
+round	n		round, rounds
+wish	n		wish, wishes
+guard	n		guard, guards
+contact	n		contact, contacts
+over	j		over
+package	n		package, packages
+travel	v		travel, travels, traveling, traveled
+sixty	m		sixty, sixties
+anniversary	n		anniversary, anniversaries
+cent	n		cent, cents
+force	v		force, forces, forcing, forced
+rest	v		rest, rests, resting, rested
+spread	v		spread, spreads, spreading
+adorable	j		adorable
+ocean	n		ocean, oceans
+percent	n		percent, percents
+shit	u		shit
+wing	n		wing, wings
+above	fw		above
+alcohol	n		alcohol, alcohols
+crash	v		crash, crashes, crashing, crashed
+insurance	n		insurance, insurances
+nuclear	j		nuclear
+pathetic	j		pathetic
+row	n		row, rows
+sight	n		sight, sights
+trash	n		trash, trashes
+available	j		available
+brave	j		brave, braver, bravest
+climb	v		climb, climbs, climbing, climbed
+earn	v		earn, earns, earning, earned
+East	n		East, east
+impress	v		impress, impresses, impressing, impressed
+league	n		league, leagues
+online	j		online
+waste	n		waste, wastes
+within	fw		within
+writer	n		writer, writers
+crowd	n		crowd, crowds
+flip	v		flip, flips, flipping, flipped
+hug	n		hug, hugs
+drag	v		drag, drags, dragging, dragged
+funeral	n		funeral, funerals
+literally	r		literally
+lousy	j		lousy, lousier, lousiest
+opinion	n		opinion, opinions
+pack	n		pack, packs
+spit	v		spit, spits, spitting, spat
+van	n		van, vans
+behavior	n		behavior, behaviors
+complain	v		complain, complains, complaining, complained
+future	j		future, futures
+interest	n		interest, interests
+itself	fw		itself
+mirror	n		mirror, mirrors
+recently	r		recently
+stripper	n		stripper, strippers
+subject	n		subject, subjects
+bright	j		bright, brighter, brightest
+design	v		design, designed, designing, designs
+general	j		general
+kidney	n		kidney, kidneys
+result	n		result, results
+strike	n		strike, strikes
+corn	n		corn, corns
+correct	j		correct
+grandmother	n		grandmother, grandmothers
+hug	v		hug, hugged, hugging, hugs
+nightmare	n		nightmare, nightmares
+ours	fw		ours
+yellow	j		yellow, yellower, yellowest
+rise	v		rise, risen, rises, rising, rose
+Christian	K		Christian, Christians
+doughnut	n		doughnut, doughnuts, donut, donuts
+original	j		original
+position	n		position, positions
+quarter	m		quarter, quarters
+fool	v		fool, fooled, fooling, fools
+annoy	v		annoy, annoyed, annoying, annoys
+can	n		can, cans
+match	n		match, matches
+play	n		play, plays
+traffic	n		traffic
+actual	j		actual
+banana	n		banana, bananas
+conference	n		conference, conferences
+lake	n		lake, lakes
+medical	j		medical
+medicine	n		medicine, medicines
+pray	v		pray, prayed, praying, prays
+shave	v		shave, shaved, shaven, shaves, shaving
+tub	n		tub, tubs
+bake	v		bake, baked, bakes, baking
+option	n		option, options
+South	n		South
+creepy	j		creepy, creepier, creepiest
+douchebag	n		douchebag, douchebags
+eventually	r		eventually
+interrupt	v		interrupt, interrupted, interrupting, interrupts
+library	n		library, libraries
+rude	j		rude, ruder, rudest
+advertisement	n		ad, ads, advertisement, advertisements, advertizement, advertizements
+danger	n		danger, dangers
+fourteen	m		fourteen, fourteens
+master	n		master, masters
+math	n		math, maths
+propose	v		propose, proposed, proposes, proposing
+Thursday	K		Thursday, Thursdays
+apart	r		apart
+darling	n		darling, darlings
+gather	v		gather, gathered, gathering, gathers
+mostly	r		mostly
+support	n		support, supports
+bubble	n		bubble, bubbles
+energy	n		energy, energies
+heavy	j		heavy, heavier, heaviest
+laser	n		laser, lasers
+manage	v		manage, managed, manages, managing
+meanwhile	r		meanwhile
+network	n		network, networks
+weapon	n		weapon, weapons
+condition	n		condition, conditions
+copy	n		copy, copies
+female	j		female
+park	v		park, parked, parking, parks
+quickly	r		quickly
+religion	n		religion, religions
+snow	n		snow, snows
+Tuesday	K		Tuesday, Tuesdays
+version	n		version, versions
+bomb	n		bomb, bombs
+clear	v		clear, cleared, clearing, clears
+faith	n		faith, faiths
+innocent	j		innocent
+remove	v		remove, removed, removes, removing
+survive	v		survive, survived, survives, surviving
+bee	n		bee, bees
+bride	n		bride, brides
+cause	n		cause, causes
+fifth	m		fifth, fifths
+several	fw		several
+basketball	n		basketball, basketballs
+downtown	n		downtown
+elephant	n		elephant, elephants
+freak	n		freak, freaks
+wipe	v		wipe, wiped, wipes, wiping
+arrest	v		arrest, arrested, arresting, arrests
+bored	j		bored
+bully	n		bully, bullies
+clock	n		clock, clocks
+indeed	r		indeed
+massage	n		massage, massages
+shape	n		shape, shapes
+skip	v		skip, skipped, skipping, skips
+strike	v		strike, stricken, strikes, striking, struck
+dry	j		dry, drier, dryer, driest, dryest
+remain	v		remain, remained, remaining, remains
+style	n		style, styles
+surgery	n		surgery, surgeries
+toe	n		toe, toes
+yard	n		yard, yards
+brilliant	j		brilliant
+circle	n		circle, circles
+duty	n		duty, duties
+enemy	n		enemy, enemies
+focus	n		focus, foci, focuses
+lover	n		lover, lovers
+midnight	n		midnight
+simply	r		simply
+Spanish	K		Spanish
+boom	u		boom
+describe	v		describe, described, describes, describing
+legal	j		legal
+Mexican	K		Mexican, Mexicans
+powerful	j		powerful, powerfull, powerfuller, powerfuler, powerfullest, powerfulest
+series	n		series
+wire	n		wire, wires
+candle	n		candle, candles
+diaper	n		diaper, diapers
+direction	n		direction, directions
+divorce	v		divorce, divorces, divorced, divorcing
+eighteen	m		eighteen, eighteens
+express	v		express, expressed, expresses, expressing
+plastic	n		plastic, plastics
+responsibility	n		responsibility, responsibilities
+starve	v		starve, starved, starves, starving
+united	j		united
+worker	n		worker, workers
+AIDS	abbr		AIDS
+hope	n		hope, hopes
+immediately	r		immediately
+nowhere	r		nowhere
+separate	v		separate, separated, separates, separating
+watch	n		watch, watches
+emotional	j		emotional
+hardly	r		hardly
+pilot	n		pilot, pilots
+vampire	n		vampire, vampires
+attitude	n		attitude, attitudes
+balloon	n		balloon, balloons
+exact	j		exact
+frankly	r		frankly
+hip	n		hip, hips
+pet	n		pet, pets
+prank	n		prank, pranks
+announcement	n		announcement, announcements
+effect	n		effect, effects
+escape	v		escape, escaped, escapes, escaping
+golden	j		golden
+nipple	n		nipple, nipples
+rough	j		rough, rougher, roughest
+stick	n		stick, sticks
+trade	v		trade, traded, trades, trading
+twin	n		twin, twins
+waiter	n		waiter, waiters
+architect	n		architect, architects
+beauty	n		beauty, beauties
+mate	n		mate, mates
+official	j		official
+practice	v		practice, practiced, practices, practicing
+t-shirt	n		t-shirt, t-shirts
+bug	n		bug, bugs
+crack	v		crack, cracked, cracking, cracks
+four hundred	m		four hundred
+half	n		half, halves
+smoke	n		smoke, smokes
+contract	n		contract, contracts
+nail	n		nail, nails
+recognize	v		recognize, recognized, recognizes, recognizing
+scientist	n		scientist, scientists
+set	n		set, sets
+shoulder	n		shoulder, shoulders
+successful	j		successful
+turd	n		turd, turds
+view	n		view, views
+basement	n		basement, basements
+degree	n		degree, degrees
+fortune	n		fortune, fortunes
+hit	n		hit, hits
+invitation	n		invitation, invitations
+nail	v		nail, nailed, nailing, nails
+oops	u		oops
+professional	j		professional
+search	n		search, searches
+swing	v		swing, swinging, swings, swung
+train	v		train, trained, training, trains
+weather	n		weather, weathers
+alarm	n		alarm, alarms
+fun	j		fun, funner, funnest
+kitty	n		kitty, kitties
+nap	n		nap, naps
+practice	n		practice, practices
+precious	j		precious
+product	n		product, products
+rabbit	n		rabbit, rabbits
+role	n		role, roles
+snack	n		snack, snacks
+sucker	n		sucker, suckers
+tag	n		tag, tags
+chef	n		chef, chefs
+chew	v		chew, chewed, chewing, chews
+evidence	n		evidence
+fantasy	n		fantasy, fantasies
+operation	n		operation, operations
+puppy	n		puppy, puppies
+rain	n		rain, rains
+spin	v		spin, spinning, spins, spun
+throat	n		throat, throats
+e-mail	v		e-mail, e-mails, e-mailing, e-mailed, email, emails, emailing, emailed
+present	v		present, presented, presenting, presents
+reality	n		reality, realities
+saint	n		saint, saints
+top	j		top
+victim	n		victim, victims
+waitress	n		waitress, waitresses
+booze	n		booze, boozes
+condom	n		condom, condoms
+director	n		director, directors
+hunt	v		hunt, hunted, hunting, hunts
+menu	n		menu, menus
+mystery	n		mystery, mysteries
+quiet	u		quiet
+regret	v		regret, regrets, regretted, regretting
+technically	r		technically
+ton	n		ton, tons
+attract	v		attract, attracted, attracting, attracts
+aware	j		aware, awarer, awarest
+chest	n		chest, chests
+dentist	n		dentist, dentists
+far	j		far, farther, further, farthest, furthest
+focus	v		focus, focused, focuses, focusing, focussed, focusses, focussing
+illegal	j		illegal
+junior	j		junior
+mouse	n		mouse, mice, mouses
+pencil	n		pencil, pencils
+sentence	n		sentence, sentences
+sixteen	m		sixteen, sixteens
+squeeze	v		squeeze, squeezed, squeezes, squeezing
+audition	n		audition, auditions
+lobster	n		lobster, lobsters
+success	n		success, successes
+terrorist	n		terrorist, terrorists
+asleep	r		asleep
+fashion	n		fashion, fashions
+glove	n		glove, gloves
+item	n		item, items
+recommend	v		recommend, recommended, recommending, recommends
+tuna	n		tuna, tunas
+warehouse	n		warehouse, warehouses
+Italian	K		Italian, Italians
+lazy	j		lazy, lazier, laziest
+tank	n		tank, tanks
+whale	n		whale, whales
+zone	n		zone, zones
+honor	v		honor, honored, honoring, honors
+panic	v		panic, panicked, panicking, panics
+bachelor	n		bachelor, bachelors
+chain	n		chain, chains
+creature	n		creature, creatures
+diamond	n		diamond, diamonds
+however	fw		however
+image	n		image, images
+parade	n		parade, parades
+rocket	n		rocket, rockets
+solution	n		solution, solutions
+cable	n		cable, cables
+culture	n		culture, cultures
+forty-five	m		forty-five
+garage	n		garage, garages
+male	j		male
+revenge	n		revenge, revenges
+shrimp	n		shrimp, shrimps
+taco	n		taco, tacos
+thin	j		thin, thinner, thinnest
+vote	n		vote, votes
+aside	r		aside
+bum	n		bum, bums
+distract	v		distract, distracted, distracting, distracts
+DVD	abbr		DVD, DVDs
+hehe	u		hehe
+humiliate	v		humiliate, humiliated, humiliates, humiliating
+locker	n		locker, lockers
+native	j		native
+performance	n		performance, performances
+policy	n		policy, policies
+pony	n		pony, ponies
+release	v		release, released, releases, releasing
+stone	n		stone, stones
+woohoo	u		woohoo
+advantage	n		advantage, advantages
+basket	n		basket, baskets
+breakup	n		breakup, breakups
+device	n		device, devices
+garden	n		garden, gardens
+patient	n		patient, patients
+pink	j		pink, pinker, pinkest
+represent	v		represent, represented, representing, represents
+thirteen	m		thirteen, thirteens
+treasure	n		treasure, treasures
+amount	n		amount, amounts
+fart	n		fart, farts
+newspaper	n		newspaper, newspapers
+wind	n		wind, winds
+act	n		act, acts
+ashamed	j		ashamed
+champion	n		champion, champions
+light	v		light, lighted, lighting, lights, lit
+per	fw		per
+scout	n		scout, scouts
+guitar	n		guitar, guitars
+mental	j		mental
+sensitive	j		sensitive
+twenty-four	m		twenty-four
+heat	n		heat, heats
+otherwise	fw		otherwise
+seventeen	m		seventeen, seventeens
+string	n		string, strings
+wind	v		wind, winds, winding, winded ; wind, winds, winding, wound
+downstairs	r		downstairs
+impressive	j		impressive
+poop	n		poop, poops
+property	n		property, properties
+skill	n		skill, skills
+walk	n		walk, walks
+dammit	u		dammit
+lead	n		lead, leads
+pancake	n		pancake, pancakes
+slow	v		slow, slowed, slowing, slows
+stranger	n		stranger, strangers
+charity	n		charity, charities
+crap	v		crap, crapped, crapping, craps
+freedom	n		freedom, freedoms
+pour	v		pour, poured, pouring, pours
+stuff	v		stuff, stuffed, stuffing, stuffs
+tradition	n		tradition, traditions
+beef	n		beef, beefs, beeves
+bite	n		bite, bites
+bullet	n		bullet, bullets
+curious	j		curious, curiouser, curiousest
+disaster	n		disaster, disasters
+factory	n		factory, factories
+forest	n		forest, forests
+middle	j		middle
+odd	j		odd
+provide	v		provide, provided, provides, providing
+repeat	v		repeat, repeated, repeating, repeats
+section	n		section, sections
+subway	n		subway, subways
+choke	v		choke, choked, chokes, choking
+cowboy	n		cowboy, cowboys
+dirt	n		dirt
+frog	n		frog, frogs
+pumpkin	n		pumpkin, pumpkins, punkin, punkins
+swallow	v		swallow, swallowed, swallowing, swallows
+bacon	n		bacon
+clever	j		clever, cleverer, cleverest
+competition	n		competition, competitions
+e-mail	n		e-mail, e-mails, email, emails
+heh	u		heh
+lick	v		lick, licked, licking, licks
+mission	n		mission, missions
+pair	n		pair, pairs
+soap	n		soap, soaps
+tail	n		tail, tails
+tattoo	n		tattoo, tattoos
+activity	n		activity, activities
+bridge	n		bridge, bridges
+detail	n		detail, details
+diet	n		diet, diets
+insult	v		insult, insulted, insulting, insults
+theme	n		theme, themes
+university	n		university, universities
+champagne	n		champagne, champagnes
+charming	j		charming
+compare	v		compare, compared, compares, comparing
+gut	n		gut, guts
+map	n		map, maps
+napkin	n		napkin, napkins
+punch	n		punch, punches
+apply	v		apply, applied, applies, applying
+challenge	v		challenge, challenged, challenges, challenging
+collect	v		collect, collected, collecting, collects
+cupcake	n		cupcake, cupcakes
+fridge	n		fridge, fridges
+imagination	n		imagination, imaginations
+joke	v		joke, joked, jokes, joking
+pad	n		pad, pads
+script	n		script, scripts
+whip	v		whip, whipped, whipping, whips, whup, whupped, whupping, whups, whoop, whoops, whooping, whooped
+left	j		left
+affair	n		affair, affairs
+benefit	n		benefit, benefits
+beyond	fw		beyond
+book	v		book, booked, booking, books
+citizen	n		citizen, citizens
+fart	v		fart, farted, farting, farts
+grant	v		grant, granted, granting, grants
+junk	n		junk, junks
+magical	j		magical
+prom	n		prom, proms
+schedule	n		schedule, schedules
+studio	n		studio, studios
+value	n		value, values
+wise	j		wise, wiser, wisest
+Bible	K		Bible, Bibles
+clue	n		clue, clues
+suicide	n		suicide, suicides
+Wednesday	K		Wednesday, Wednesdays
+friendly	j		friendly, friendlier, friendliest
+claim	v		claim, claimed, claiming, claims
+complicate	v		complicate, complicated, complicates, complicating
+doubt	n		doubt, doubts
+generation	n		generation, generations
+grave	n		grave, graves
+require	v		require, required, requires, requiring
+stair	n		stair, stairs
+album	n		album, albums
+depend	v		depend, depended, depending, depends
+maid	n		maid, maids
+moron	n		moron, morons
+necessary	j		necessary
+oven	n		oven, ovens
+paint	n		paint, paints
+refer	v		refer, referred, referring, refers
+scratch	v		scratch, scratched, scratches, scratching
+spill	v		spill, spilled, spilling, spills, spilt
+stain	n		stain, stains
+adopt	v		adopt, adopted, adopting, adopts
+brush	v		brush, brushed, brushes, brushing
+delivery	n		delivery, deliveries
+disappear	v		disappear, disappeared, disappearing, disappears
+elementary	j		elementary
+humor	n		humor, humors
+tear	n		tear, tears
+trap	n		trap, traps
+amazing	j		amazing
+Asian	K		Asian, Asians
+boot	n		boot, boots
+connection	n		connection, connections
+eve	n		eve, eves
+happiness	n		happiness
+lifetime	n		lifetime, lifetimes
+officially	r		officially
+quality	n		quality, qualities
+agreement	n		agreement, agreements
+argument	n		argument, arguments
+carpet	n		carpet, carpets
+crisis	n		crisis, crises
+design	n		design, designs
+drawer	n		drawer, drawers
+further	r		further
+incredibly	r		incredibly
+loose	j		loose, looser, loosest
+pair	m		pair, pairs
+refuse	v		refuse, refused, refuses, refusing
+risk	n		risk, risks
+selfish	j		selfish
+village	n		village, villages
+anger	n		anger, angers
+assure	v		assure, assured, assures, assuring
+bet	n		bet, bets
+bingo	n		bingo
+bunny	n		bunny, bunnies
+crawl	v		crawl, crawled, crawling, crawls
+demand	v		demand, demanded, demanding, demands
+desperate	j		desperate
+elevator	n		elevator, elevators
+goat	n		goat, goats
+honeymoon	n		honeymoon, honeymoons
+insist	v		insist, insisted, insisting, insists
+million	n		million, millions
+murder	v		murder, murdered, murdering, murders
+penny	n		penny, pennies
+usual	j		usual
+beloved	j		beloved
+copy	v		copy, copied, copies, copying
+festival	n		festival, festivals
+tennis	n		tennis
+threaten	v		threaten, threatened, threatening, threatens
+beginning	n		beginning, beginnings
+cigar	n		cigar, cigars
+dancer	n		dancer, dancers
+heck	n		heck
+low	r		low, lower, lowest
+material	n		material, materials
+Yankee	K		Yankee, Yankees
+chapter	n		chapter, chapters
+chat	v		chat, chats, chatted, chatting
+homeless	j		homeless
+lap	n		lap, laps
+major	j		major
+mark	v		mark, marked, marking, marks
+river	n		river, rivers
+shark	n		shark, sharks
+strength	n		strength, strengths
+accidentally	r		accidentally
+ancient	j		ancient
+collection	n		collection, collections
+exercise	n		exercise, exercises
+include	v		include, included, includes, including
+muffin	n		muffin, muffins
+offense	n		offense, offenses
+screen	n		screen, screens
+tomato	n		tomato, tomatoes
+aha	u		aha
+cafeteria	n		cafeteria, cafeterias
+crack	n		crack, cracks
+crappy	j		crappy, crappier, crappiest
+Japanese	K		Japanese
+statue	n		statue, statues
+supply	n		supply, supplies
+versus	fw		versus
+winter	n		winter, winters
+tool	n		tool, tools
+asleep	j		asleep
+bend	v		bend, bending, bends, bent
+commitment	n		commitment, commitments
+disturb	v		disturb, disturbed, disturbing, disturbs
+fish	v		fish, fished, fishes, fishing
+joy	n		joy, joys
+presentation	n		presentation, presentations
+shove	v		shove, shoved, shoves, shoving
+tube	n		tube, tubes
+being	n		being, beings
+damn	n		damn, damns
+experiment	n		experiment, experiments
+fellow	j		fellow
+German	K		German, Germans
+jar	n		jar, jars
+mint	n		mint, mints
+physical	j		physical
+punish	v		punish, punished, punishes, punishing
+remote	n		remote, remotes
+slut	n		slut, sluts
+twist	v		twist, twisted, twisting, twists
+cap	n		cap, caps
+criminal	n		criminal, criminals
+eight hundred	m		eight hundred
+inspire	v		inspire, inspired, inspires, inspiring
+main	j		main
+panda	n		panda, pandas
+sink	v		sink, sank, sinking, sinks, sunk, sunken
+smooth	j		smooth, smoother, smoothest
+snap	v		snap, snapped, snapping, snaps
+thumb	n		thumb, thumbs
+witness	n		witness, witnesses
+abandon	v		abandon, abandoned, abandoning, abandons
+affect	v		affect, affected, affecting, affects
+beard	n		beard, beards
+bucket	n		bucket, buckets
+county	n		county, counties
+gain	v		gain, gained, gaining, gains
+poem	n		poem, poems
+reporter	n		reporter, reporters
+review	n		review, reviews
+training	n		training, trainings
+among	fw		among, amongst
+battery	n		battery, batteries
+deny	v		deny, denied, denies, denying
+electric	j		electric
+flavor	n		flavor, flavors
+forbid	v		forbid, forbad, forbade, forbidden, forbidding, forbids
+fudge	n		fudge, fudges
+hooray	u		hooray
+obsess	v		obsess, obsessed, obsesses, obsessing
+positive	j		positive
+rob	v		rob, robbed, robbing, robs
+signal	n		signal, signals
+solid	j		solid
+website	n		website, websites
+aye	r		aye, ay
+century	n		century, centuries
+click	v		click, clicked, clicking, clicks
+cracker	n		cracker, crackers
+dry-cleaning	n		dry-cleaning
+dump	n		dump, dumps
+effort	n		effort, efforts
+gate	n		gate, gates
+hooker	n		hooker, hookers
+impression	n		impression, impressions
+inappropriate	j		inappropriate
+inspector	n		inspector, inspectors
+statement	n		statement, statements
+thrill	v		thrill, thrilled, thrilling, thrills
+wiener	n		wiener, wieners
+bond	v		bond, bonded, bonding, bonds
+challenge	n		challenge, challenges
+filthy	j		filthy, filthier, filthiest
+grandfather	n		grandfather, grandfathers
+host	n		host, hosts
+producer	n		producer, producers
+witch	n		witch, witches
+appropriate	j		appropriate
+coincidence	n		coincidence, coincidences
+furniture	n		furniture
+laugh	n		laugh, laughs
+lemon	n		lemon, lemons
+load	v		load, loaded, loading, loads
+mock	v		mock, mocked, mocking, mocks
+normally	r		normally
+physics	n		physics
+sack	n		sack, sacks
+stock	n		stock, stocks
+storm	n		storm, storms
+wheelchair	n		wheelchair, wheelchairs
+announce	v		announce, announced, announces, announcing
+bagel	n		bagel, bagels
+cocktail	n		cocktail, cocktails
+committee	n		committee, committees
+crew	n		crew, crews
+defense	n		defense, defenses
+extremely	r		extremely
+file	n		file, files
+haircut	n		haircut, haircuts
+loss	n		loss, losses
+mark	n		mark, marks
+proof	n		proof, proofs
+salt	n		salt, salts
+score	v		score, scored, scores, scoring
+spare	v		spare, spared, spares, sparing
+tape	v		tape, taped, tapes, taping
+ex	n		ex, exes
+fairy	n		fairy, fairies
+fort	n		fort, forts
+grape	n		grape, grapes
+including	fw		including
+makeup	n		makeup, makeups, make-up, make-ups
+nation	n		nation, nations
+six hundred	m		six hundred
+block	v		block, blocked, blocking, blocks
+childhood	n		childhood, childhoods
+cut	n		cut, cuts
+develop	v		develop, developed, developing, develops
+race	v		race, raced, races, racing
+reference	n		reference, references
+shorts	n		shorts
+talk	n		talk, talks
+therapist	n		therapist, therapists
+tip	v		tip, tipped, tipping, tips
+tone	n		tone, tones
+warm	v		warm, warmed, warming, warms
+accent	n		accent, accents
+avenue	n		avenue, avenues
+below	fw		below
+cloud	n		cloud, clouds
+concern	n		concern, concerns
+distance	n		distance, distances
+doubt	v		doubt, doubted, doubting, doubts
+exhaust	v		exhaust, exhausted, exhausting, exhausts
+goal	n		goal, goals
+roll	n		roll, rolls
+suggestion	n		suggestion, suggestions
+grocery	n		grocery, groceries
+belief	n		belief, beliefs
+bump	v		bump, bumped, bumping, bumps
+inch	n		inch, inches
+jury	n		jury, juries
+neat	j		neat, neater, neatest
+odds	n		odds
+reservation	n		reservation, reservations
+rush	v		rush, rushed, rushes, rushing
+spider	n		spider, spiders
+squirrel	n		squirrel, squirrels
+topic	n		topic, topics
+toss	v		toss, tossed, tosses, tossing
+uniform	n		uniform, uniforms
+violence	n		violence, violences
+wide	j		wide, wider, widest
+zoo	n		zoo, zoos
+boo	u		boo
+bullshit	n		bullshit, bullshits
+cruel	j		cruel, crueler, crueller, cruelest, cruellest
+dial	v		dial, dialed, dialing, dials
+jeans	n		jeans
+pile	n		pile, piles
+poison	n		poison, poisons
+pure	j		pure, purer, purest
+romance	n		romance, romances
+slave	n		slave, slaves
+slowly	r		slowly, slowlier, slowliest
+awake	j		awake
+belly	n		belly, bellies
+booth	n		booth, booths
+gentle	j		gentle, gentler, gentlest
+opera	n		opera, operas, opere
+pipe	n		pipe, pipes
+poster	n		poster, posters
+Russian	K		Russian, Russians
+sweep	v		sweep, sweeping, sweeps, swept
+sword	n		sword, swords
+ultimate	j		ultimate
+debate	n		debate, debates
+explode	v		explode, exploded, explodes, exploding
+float	v		float, floated, floating, floats
+justice	n		justice
+kick	n		kick, kicks
+poker	n		poker, pokers
+pride	n		pride, prides
+psych	v		psych, psyched, psyching, psychs
+rain	v		rain, rained, raining, rains
+rare	j		rare, rarer, rarest
+rumor	n		rumor, rumors
+title	n		title, titles
+vision	n		vision, visions
+wrestle	v		wrestle, wrestled, wrestles, wrestling
+column	n		column, columns
+connect	v		connect, connected, connecting, connects
+hockey	n		hockey
+hook	n		hook, hooks
+kidnap	v		kidnap, kidnaped, kidnaping, kidnapped, kidnapping, kidnaps
+limo	n		limo, limos
+painful	j		painful, painfuller, painfullest
+path	n		path, paths
+permission	n		permission, permissions
+prince	n		prince, princes
+process	n		process, processes
+senator	n		senator, senators
+smash	v		smash, smashed, smashes, smashing
+mean	j		mean, meaner, meanest
+anytime	r		anytime
+back	j		back
+bat	n		bat, bats
+ceremony	n		ceremony, ceremonies
+declare	v		declare, declared, declares, declaring
+helpful	j		helpful
+iron	n		iron, irons
+picture	v		picture, pictured, pictures, picturing
+print	v		print, printed, printing, prints
+rope	n		rope, ropes
+sail	v		sail, sailed, sailing, sails
+sleep	n		sleep, sleeps
+attend	v		attend, attended, attending, attends
+doom	v		doom, doomed, dooming, dooms
+education	n		education, educations
+flush	v		flush, flushed, flushes, flushing
+fry	n		fry, fries
+melt	v		melt, melted, melting, melts
+pardon	v		pardon, pardoned, pardoning, pardons
+passion	n		passion, passions
+personally	r		personally
+poop	v		poop, pooped, pooping, poops
+popcorn	n		popcorn
+pussy	n		pussy, pussies
+trick	v		trick, tricked, tricking, tricks
+zombie	n		zombie, zombi, zombies, zombis
+ankle	n		ankle, ankles
+bail	v		bail, bailed, bailing, bails
+bowling	n		bowling
+discount	n		discount, discounts
+entertainment	n		entertainment, entertainments
+excuse	n		excuse, excuses
+jazz	n		jazz
+kind	j		kind, kinder, kindest
+lion	n		lion, lions
+match	v		match, matched, matches, matching
+prayer	n		prayer, prayers
+stamp	n		stamp, stamps
+betray	v		betray, betrayed, betraying, betrays
+bracelet	n		bracelet, bracelets
+brownie	n		brownie, brownies
+creative	j		creative
+expression	n		expression, expressions
+lock	n		lock, locks
+negative	j		negative
+pickle	n		pickle, pickles
+puzzle	n		puzzle, puzzles
+recipe	n		recipe, recipes
+stab	v		stab, stabbed, stabbing, stabs
+toward	fw		toward, towards
+wave	v		wave, waved, waves, waving
+wherever	fw		wherever
+article	n		article, articles
+backwards	r		backwards
+central	j		central
+hamburger	n		hamburger, hamburgers
+mustache	n		mustache, moustache, moustaches, mustaches
+pudding	n		pudding, puddings
+seek	v		seek, seeking, seeks, sought
+slide	v		slide, slid, slides, sliding
+tit	n		tit, tits
+trial	n		trial, trials
+trophy	n		trophy, trophies
+best	n		best, bests
+damage	n		damage, damages
+decent	j		decent
+easily	r		easily
+engine	n		engine, engines
+journey	n		journey, journeys
+ketchup	n		ketchup, catchup, catchups, catsup, catsups, ketchups
+lawn	n		lawn, lawns
+place	v		place, placed, places, placing
+pretzel	n		pretzel, pretzels
+routine	n		routine, routines
+sand	n		sand, sands
+someplace	r		someplace
+stretch	v		stretch, stretched, stretches, stretching
+whack	v		whack, whacked, whacking, whacks
+bloody	j		bloody, bloodier, bloodiest
+brand	n		brand, brands
+British	K		British
+budget	n		budget, budgets
+cabin	n		cabin, cabins
+determine	v		determine, determined, determines, determining
+doggie	n		doggie, doggy, doggies
+entertain	v		entertain, entertained, entertaining, entertains
+helmet	n		helmet, helmets
+jackass	n		jackass, jackasses
+media	n		media
+motion	n		motion, motions
+poke	v		poke, poked, pokes, poking
+practically	r		practically
+rule	v		rule, ruled, rules, ruling
+scotch	n		scotch, scotches
+source	n		source, sources
+spoil	v		spoil, spoiled, spoiling, spoils, spoilt
+teenager	n		teenager, teenagers, teen, teens
+turtle	n		turtle, turtles
+visit	n		visit, visits
+authority	n		authority, authorities
+bleed	v		bleed, bled, bleeding, bleeds
+comment	n		comment, comments
+compete	v		compete, competed, competes, competing
+confidence	n		confidence
+convention	n		convention, conventions
+defend	v		defend, defended, defending, defends
+flash	n		flash, flashes
+heal	v		heal, healed, healing, heals
+hippie	n		hippie, hippies, hippy
+inside	n		inside, insides
+past	j		past
+phase	n		phase, phases
+puppet	n		puppet, puppets
+respond	v		respond, responded, responding, responds
+reveal	v		reveal, revealed, revealing, reveals
+sharp	j		sharp, sharper, sharpest
+transfer	v		transfer, transferred, transferring, transfers
+wig	n		wig, wigs
+aisle	n		aisle, aisles
+command	n		command, commands
+detective	n		detective, detectives
+dolphin	n		dolphin, dolphins
+exit	n		exit, exits
+expert	n		expert, experts
+grand	j		grand, grander, grandest
+heat	v		heat, heated, heating, heats
+industry	n		industry, industries
+label	n		label, labels
+limit	n		limit, limits
+mature	j		mature, maturer, maturest
+pitch	v		pitch, pitched, pitches, pitching
+pump	v		pump, pumped, pumping, pumps
+racist	j		racist
+swing	n		swing, swings
+whom	fw		whom
+comedian	n		comedian, comedians, comedienne, comediennes
+compliment	n		compliment, compliments
+fork	n		fork, forks
+guarantee	v		guarantee, guaranteed, guaranteeing, guarantees
+magician	n		magician, magicians
+murderer	n		murderer, murderers
+occur	v		occur, occurred, occurring, occurs
+pork	n		pork
+soccer	n		soccer
+wave	n		wave, waves
+access	n		access, accesses
+actress	n		actress, actresses
+backup	n		backup, backups
+bam	u		bam
+behave	v		behave, behaved, behaves, behaving
+encourage	v		encourage, encouraged, encourages, encouraging
+estate	n		estate, estates
+fellow	n		fellow, fellows
+flirt	v		flirt, flirted, flirting, flirts
+handicap	n		handicap, handicaps
+hose	n		hose, hoses
+incident	n		incident, incidents
+lost	j		lost
+occasion	n		occasion, occasions
+route	n		route, routes
+secretary	n		secretary, secretaries
+classy	j		classy, classier, classiest
+confess	v		confess, confessed, confesses, confessing
+drown	v		drown, drowned, drowning, drowns
+duh	u		duh
+environment	n		environment, environments
+false	j		false, falser, falsest
+highly	r		highly
+legend	n		legend, legends
+production	n		production, productions
+tale	n		tale, tales
+talented	j		talented
+threat	n		threat, threats
+vegetable	n		vegetable, vegetables
+amen	u		amen
+capital	n		capital, capitals
+cruise	n		cruise, cruises
+experience	v		experience, experienced, experiences, experiencing
+forth	r		forth
+judgment	n		judgment, judgement, judgements, judgments
+nonsense	n		nonsense
+offend	v		offend, offended, offending, offends
+pepper	n		pepper, peppers
+phrase	n		phrase, phrases
+picnic	n		picnic, picnics
+privacy	n		privacy
+self	n		self, selves
+shitty	j		shitty, shittier, shittiest
+smell	n		smell, smells
+attach	v		attach, attached, attaches, attaching
+billion	m		billion, billions
+cheers	u		cheers
+coma	n		coma, comas
+contain	v		contain, contained, containing, contains
+earring	n		earring, earrings
+fascinating	j		fascinating
+fear	v		fear, feared, fearing, fears
+gal	n		gal, gals
+ham	n		ham, hams
+pronounce	v		pronounce, pronounced, pronounces, pronouncing
+sample	n		sample, samples
+victory	n		victory, victories
+behold	u		behold
+cereal	n		cereal, cereals
+concentrate	v		concentrate, concentrated, concentrates, concentrating
+depressed	j		depressed
+drama	n		drama, dramas
+explanation	n		explanation, explanations
+fate	n		fate, fates
+hallway	n		hallway, hallways
+ninety	m		ninety, nineties
+particular	j		particular
+pleased	j		pleased
+response	n		response, responses
+search	v		search, searched, searches, searching
+cold	n		cold, colds
+ground	v		ground, grounds, grounding, grounded
+liquor	n		liquor, liquors
+lower	v		lower, lowers, lowering, lowered
+miserable	j		miserable, miserabler, miserablest
+pin	n		pin, pins
+purchase	v		purchase, purchased, purchases, purchasing
+satisfy	v		satisfy, satisfied, satisfies, satisfying
+sexually	r		sexually
+shout	v		shout, shouted, shouting, shouts
+site	n		site, sites
+thee	fw		thee
+tonight	n		tonight
+unit	n		unit, units
+complaint	n		complaint, complaints
+condo	n		condo, condoes, condos
+cool	v		cool, cooled, cooling, cools
+donate	v		donate, donated, donates, donating
+fur	n		fur, furs
+good-looking	j		good-looking
+gravy	n		gravy, gravies
+imaginary	j		imaginary
+lemonade	n		lemonade, lemonades
+muscle	n		muscle, muscles
+nearly	r		nearly
+opposite	n		opposite, opposites
+rent	n		rent, rents
+sweat	v		sweat, sweated, sweating, sweats
+tiger	n		tiger, tigers
+valuable	j		valuable
+alcoholic	n		alcoholic, alcoholics
+arrest	n		arrest, arrests
+counselor	n		counselor, counselors
+failure	n		failure, failures
+farmer	n		farmer, farmers
+horn	n		horn, horns
+human	n		human, humans
+lamp	n		lamp, lamps
+orange	j		orange
+peach	n		peach, peaches
+roller	n		roller, rollers
+staff	n		staff, staffs, staves
+text	n		text, texts
+thief	n		thief, thieves
+force	n		force, forces
+secret	j		secret
+approve	v		approve, approved, approves, approving
+campus	n		campus, campuses
+coast	n		coast, coasts
+cure	n		cure, cures
+dinosaur	n		dinosaur, dinosaurs
+directly	r		directly
+dry	v		dry, dried, dries, drying
+haunt	v		haunt, haunted, haunting, haunts
+location	n		location, locations
+open	j		open
+owner	n		owner, owners
+patch	n		patch, patches
+treatment	n		treatment, treatments
+trunk	n		trunk, trunks
+abortion	n		abortion, abortions
+bark	v		bark, barked, barking, barks
+bartender	n		bartender, bartenders
+brunch	n		brunch, brunches
+casual	j		casual
+chaos	n		chaos
+chief	n		chief, chiefs
+chop	n		chop, chops
+dust	n		dust, dusts
+intend	v		intend, intended, intending, intends
+lottery	n		lottery, lotteries
+musical	j		musical
+opening	n		opening, openings
+personality	n		personality, personalities
+publish	v		publish, published, publishes, publishing
+sausage	n		sausage, sausages
+spot	v		spot, spots, spotted, spotting
+underneath	fw		underneath
+unfair	j		unfair, unfairer, unfairest
+violent	j		violent, violenter, violentest
+wizard	n		wizard, wizards
+aboard	r		aboard
+argue	v		argue, argued, argues, arguing
+attempt	v		attempt, attempted, attempting, attempts
+badly	r		badly
+bush	n		bush, bushes
+fold	v		fold, folded, folding, folds
+footage	n		footage
+height	n		height, heights
+labor	n		labor, labors
+nephew	n		nephew, nephews
+pass	n		pass, passes
+punk	n		punk, punks
+reaction	n		reaction, reactions
+shy	j		shy, shier, shyer, shiest, shyest
+cage	n		cage, cages
+civil	j		civil
+colonel	n		colonel, colonels
+courage	n		courage
+cure	v		cure, cured, cures, curing
+delightful	j		delightful
+emotion	n		emotion, emotions
+expose	v		expose, exposed, exposes, exposing
+fence	n		fence, fences
+glue	n		glue, glues
+noodle	n		noodle, noodles
+organ	n		organ, organs
+pole	n		pole, poles
+refrigerator	n		refrigerator, refrigerators
+skull	n		skull, skulls
+taxi	n		taxi, taxies, taxis
+touch	n		touch, touches
+airline	n		airline, airlines
+background	n		background, backgrounds
+bravo	u		bravo
+cheek	n		cheek, cheeks
+count	n		count, counts
+expense	n		expense, expenses
+Irish	K		Irish
+ladder	n		ladder, ladders
+mug	n		mug, mugs
+nickname	n		nickname, nicknames
+pea	n		pea, peas
+principal	n		principal, principals
+rack	n		rack, racks
+session	n		session, sessions
+soldier	n		soldier, soldiers
+urine	n		urine
+virgin	n		virgin, virgins
+wander	v		wander, wandered, wandering, wanders
+bump	n		bump, bumps
+carrot	n		carrot, carrots
+chili	n		chili, chilis, chile, chiles, chilies, chilli, chillies
+circus	n		circus, circuses
+former	j		former
+generous	j		generous
+gesture	n		gesture, gestures
+halfway	r		halfway
+inside	j		inside
+ninja	n		ninja, ninjas
+o'clock	r		o'clock
+promise	n		promise, promises
+prostitute	n		prostitute, prostitutes
+round	r		round
+shelter	n		shelter, shelters
+sperm	n		sperm, sperms
+technology	n		technology, technologies
+thanks	n		thanks
+agent	n		agent, agents
+ability	n		ability, abilities
+awfully	r		awfully
+cherry	n		cherry, cherries
+discussion	n		discussion, discussions
+documentary	n		documentary, documentaries
+invest	v		invest, invested, investing, invests
+jet	n		jet, jets
+knowledge	n		knowledge
+load	n		load, loads
+minister	n		minister, ministers
+motherfucker	n		motherfucker, motherfuckers
+offensive	j		offensive
+promote	v		promote, promoted, promotes, promoting
+retire	v		retire, retired, retires, retiring
+singer	n		singer, singers
+specific	j		specific
+sudden	n		sudden
+tuck	v		tuck, tucked, tucking, tucks
+sin	n		sin, sins
+chart	n		chart, charts
+grader	n		grader, graders
+ant	n		ant, ants
+bull	n		bull, bulls
+carefully	r		carefully
+cleaning	n		cleaning, cleanings
+dork	n		dork, dorks
+dummy	n		dummy, dummies
+exam	n		exam, exams
+helicopter	n		helicopter, helicopters
+moustache	n		moustache, moustaches
+rate	n		rate, rates
+recall	v		recall, recalled, recalling, recalls
+reject	v		reject, rejected, rejecting, rejects
+ski	v		ski, skied, skiing, skis
+spy	v		spy, spied, spies, spying
+stress	n		stress, stresses
+therapy	n		therapy, therapies
+travel	n		travel, travels
+upper	j		upper
+very	j		very
+sponge	n		sponge, sponges
+profit	n		profit, profits
+assignment	n		assignment, assignments
+bounce	v		bounce, bounced, bounces, bouncing
+branch	n		branch, branches
+CD	abbr		CD, CDs
+daily	j		daily
+dice	n		dice, dices
+dignity	n		dignity, dignities
+entirely	r		entirely
+flatter	v		flatter, flatters, flattered, flattering
+form	v		form, formed, forming, forms
+fraud	n		fraud, frauds
+offer	n		offer, offers
+pit	n		pit, pits
+slow	r		slow, slower, slowest
+status	n		status, statuses
+stroke	n		stroke, strokes
+terrify	v		terrify, terrified, terrifies, terrifying
+thirty-five	m		thirty-five
+yogurt	n		yogurt, yoghourt, yoghourts, yoghurt, yoghurts, yogurts
+random	j		random
+blond	j		blond, blonde, blonder, blondest
+cube	n		cube, cubes
+alley	n		alley, alleys
+arrange	v		arrange, arranged, arranges, arranging
+coupon	n		coupon, coupons
+ditch	v		ditch, ditched, ditches, ditching
+drunk	j		drunk, drunker, drunkest
+edge	n		edge, edges
+gamble	v		gamble, gambled, gambles, gambling
+gray	j		gray, grayer, grayest, grey, greyer, greyest
+hostage	n		hostage, hostages
+inform	v		inform, informed, informing, informs
+likely	j		likely, likelier, likeliest
+mask	n		mask, masks
+nasty	j		nasty, nastier, nastiest
+Olympics	K		Olympics
+panties	n		panties
+priest	n		priest, priests
+rock	j		rock
+shine	v		shine, shined, shines, shining, shone
+shower	v		shower, showered, showering, showers
+left	r		left
+capable	j		capable
+corporation	n		corporation, corporations
+delete	v		delete, deleted, deletes, deleting
+dental	j		dental
+engagement	n		engagement, engagements
+entitle	v		entitle, entitled, entitles, entitling
+howdy	u		howdy
+ironic	j		ironic
+movement	n		movement, movements
+piano	n		piano, pianos
+scooter	n		scooter, scooters
+silver	n		silver, silvers
+slightly	r		slightly
+sort	v		sort, sorted, sorting, sorts
+tragic	j		tragic
+underpants	n		underpants
+cabinet	n		cabinet, cabinets
+debt	n		debt, debts
+global	j		global
+hereby	r		hereby
+kindergarten	n		kindergarten, kindergartens
+mustard	n		mustard
+old-fashioned	j		old-fashioned
+procedure	n		procedure, procedures
+progress	n		progress, progresses
+scale	n		scale, scales
+select	v		select, selected, selecting, selects
+rib	n		rib, ribs
+armed	j		armed
+astronaut	n		astronaut, astronauts
+backyard	n		backyard, backyards
+camp	v		camp, camped, camping, camps
+capture	v		capture, captured, captures, capturing
+cart	n		cart, carts
+casino	n		casino, casinos
+Catholic	K		Catholic
+chop	v		chop, chopped, chopping, chops
+cleaner	n		cleaner, cleaners
+desert	n		desert, deserts
+ex-boyfriend	n		ex-boyfriend, ex-boyfriends
+executive	n		executive, executives
+foreign	j		foreign
+fully	r		fully
+interview	v		interview, interviewed, interviewing, interviews
+lean	v		lean, leaned, leaning, leans
+louse	n		louse, lice, louses
+march	v		march, marched, marches, marching
+novel	n		novel, novels
+one thousand	m		one thousand
+orange	n		orange, oranges
+sense	v		sense, sensed, senses, sensing
+slice	n		slice, slices
+species	n		species
+strip-club	n		strip-club
+weigh	v		weigh, weighed, weighing, weighs
+weirdo	n		weirdo, weirdos
+shadow	n		shadow, shadows
+accomplish	v		accomplish, accomplished, accomplishes, accomplishing
+barbecue	n		barbecue, barbecues, barbeque, barbeques, BBQ
+cast	v		cast, casting, casts
+curse	n		curse, curses
+define	v		define, defined, defines, defining
+double	v		double, doubled, doubles, doubling
+equipment	n		equipment
+fever	n		fever, fevers
+front	j		front
+gig	n		gig, gigs
+harassment	n		harassment, harassments
+intelligent	j		intelligent
+karate	n		karate
+manner	n		manner, manners
+marijuana	n		marijuana, marihuana
+operate	v		operate, operated, operates, operating
+post	v		post, posted, posting, posts
+quest	n		quest, quests
+raise	n		raise, raises
+raisin	n		raisin, raisins
+record	v		record, recorded, recording, records
+religious	j		religious
+skinny	j		skinny, skinnier, skinniest
+slide	n		slide, slides
+stinky	j		stinky, stinkier, stinkiest
+sushi	n		sushi
+thy	fw		thy, thine
+whew	u		whew
+adult	j		adult
+allergic	j		allergic
+appearance	n		appearance, appearances
+cave	n		cave, caves
+drunken	j		drunken
+fireman	n		fireman, firemen
+frame	n		frame, frames
+graduate	v		graduate, graduated, graduates, graduating
+hammer	n		hammer, hammers
+naughty	j		naughty, naughtier, naughtiest
+nine hundred	m		nine hundred
+salary	n		salary, salaries
+signature	n		signature, signatures
+slap	n		slap, slaps
+special	n		special, specials
+bowl	v		bowl, bowled, bowling, bowls
+border	n		border, borders
+afterwards	r		afterwards
+curtain	n		curtain, curtains
+defeat	v		defeat, defeated, defeating, defeats
+desire	n		desire, desires
+ex-wife	n		ex-wife, ex-wives
+firework	n		firework, fireworks
+habit	n		habit, habits
+lane	n		lane, lanes
+late	r		late, later, latest
+management	n		management, managements
+mighty	j		mighty, mightier, mightiest
+Muslim	K		Muslim, Muslims
+nanny	n		nanny, nannies
+nicely	r		nicely
+polite	j		polite, politer, politest
+political	j		political, politically
+rage	n		rage, rages
+rainbow	n		rainbow, rainbows
+smelly	j		smelly, smellier, smelliest
+tissue	n		tissue, tissues
+triangle	n		triangle, triangles
+useless	j		useless
+visitor	n		visitor, visitors
+vodka	n		vodka, vodkas
+angle	n		angle, angles
+anonymous	j		anonymous
+calendar	n		calendar, calendars
+comic	n		comic, comics
+dibs	n		dibs
+dip	n		dip, dips
+financial	j		financial
+flat	j		flat, flatter, flattest
+grand	n		grand, grands
+identity	n		identity, identities
+light	j		light, lighter, lightest
+living	j		living
+register	v		register, registered, registering, registers
+shocking	j		shocking
+shopping	n		shopping
+sixth	m		sixth, sixths
+spoon	n		spoon, spoons
+stop	n		stop, stops
+strawberry	n		strawberry, strawberries
+target	n		target, targets
+teenage	j		teenage
+thick	j		thick, thicker, thickest
+Web	K		Web
+whoops	u		whoops
+counter	n		counter, counters
+agency	n		agency, agencies
+carnival	n		carnival, carnivals
+confirm	v		confirm, confirmed, confirming, confirms
+corpse	n		corpse, corpses
+disagree	v		disagree, disagreed, disagreeing, disagrees
+feature	n		feature, features
+firm	n		firm, firms
+fit	n		fit, fits
+hill	n		hill, hills
+hopefully	r		hopefully
+jam	n		jam, jams
+lamb	n		lamb, lambs
+local	n		local, locals
+log	n		log, logs
+party	v		party, partied, parties, partying
+printer	n		printer, printers
+sketch	n		sketch, sketches
+ski	n		ski, skis
+steam	n		steam, steams
+superhero	n		superhero, superheroes
+terribly	r		terribly
+toothbrush	n		toothbrush, toothbrushes
+top	v		top, topped, topping, tops
+council	n		council, councils
+deck	n		deck, decks
+dragon	n		dragon, dragons
+election	n		election, elections
+hah	u		hah
+lack	n		lack, lacks
+lawsuit	n		lawsuit, lawsuits
+lecture	n		lecture, lectures
+mysterious	j		mysterious
+pleasant	j		pleasant, pleasanter, pleasantest
+pregnancy	n		pregnancy, pregnancies
+professional	n		professional, professionals
+reward	n		reward, rewards
+risk	v		risk, risked, risking, risks
+rose	n		rose, roses
+scientific	j		scientific
+specifically	r		specifically
+tune	n		tune, tunes
+acid	n		acid, acids
+argh	u		argh
+candidate	n		candidate, candidates
+differently	r		differently
+economy	n		economy, economies
+eighty	m		eighty, eighties
+fee	n		fee, fees
+flame	n		flame, flames
+foundation	n		foundation, foundations
+joint	n		joint, joints
+oy	u		oy
+punishment	n		punishment, punishments
+rally	n		rally, rallies
+reception	n		reception, receptions
+request	n		request, requests
+resist	v		resist, resisted, resisting, resists
+schedule	v		schedule, scheduled, schedules, scheduling
+seven hundred	m		seven hundred
+shock	n		shock, shocks
+sore	j		sore, sorer, sorest
+suspect	v		suspect, suspected, suspecting, suspects
+union	n		union, unions
+telephone	n		telephone, telephones
+extra	r		extra
+accuse	v		accuse, accused, accuses, accusing
+ape	n		ape, apes
+badge	n		badge, badges
+barn	n		barn, barns
+buck	n		buck, bucks
+catch	n		catch, catches
+divide	v		divide, divided, divides, dividing
+eternity	n		eternity, eternities
+hopeless	j		hopeless
+intervention	n		intervention, interventions
+jam	v		jam, jammed, jamming, jams
+knock	u		knock
+mattress	n		mattress, mattresses
+millionaire	n		millionaire, millionaires, millionnaire, millionnaires
+observe	v		observe, observed, observes, observing
+react	v		react, reacted, reacting, reacts
+speaker	n		speaker, speakers
+spicy	j		spicy, spicier, spiciest
+stadium	n		stadium, stadia, stadiums
+standard	n		standard, standards
+syndrome	n		syndrome, syndromes
+unhappy	j		unhappy, unhappier, unhappiest
+vow	n		vow, vows
+will	n		will, wills
+youth	n		youth, youths
+admire	v		admire, admired, admires, admiring
+ambulance	n		ambulance, ambulances
+bonus	n		bonus, bonuses
+commission	n		commission, commissions
+crotch	n		crotch, crotches
+deer	n		deer, deers
+fountain	n		fountain, fountains
+grease	n		grease, greases
+immigrant	n		immigrant, immigrants
+injury	n		injury, injuries
+intense	j		intense, intenser, intensest
+journal	n		journal, journals
+launch	v		launch, launched, launches, launching
+medal	n		medal, medals
+mile	n		mile, miles
+plant	v		plant, planted, planting, plants
+rescue	v		rescue, rescued, rescues, rescuing
+semester	n		semester, semesters
+tire	n		tire, tires
+worship	v		worship, worshiped, worshiping, worships
+seed	n		seed, seeds
+dot	n		dot, dots
+a.m.	abbr		a.m., am, AM, A.M.
+alert	n		alert, alerts
+confident	j		confident
+currently	r		currently
+disco	n		disco, discos
+escape	n		escape, escapes
+film	v		film, filmed, filming, films
+found	v		found, founds, founding, founded
+frustrate	v		frustrate, frustrated, frustrates, frustrating
+improve	v		improve, improved, improves, improving
+intercourse	n		intercourse, intercourses
+investment	n		investment, investments
+jelly	n		jelly, jellies
+loan	v		loan, loaned, loaning, loans
+musical	n		musical, musicals
+protest	v		protest, protested, protesting, protests
+seal	v		seal, sealed, sealing, seals
+shock	v		shock, shocked, shocking, shocks
+silent	j		silent, silenter, silentest
+temperature	n		temperature, temperatures
+testicle	n		testicle, testicles
+typical	j		typical
+unusual	j		unusual
+approach	v		approach, approached, approaches, approaching
+April	K		April, Aprils
+attempt	n		attempt, attempts
+bow	n		bow, bows
+castle	n		castle, castles
+dine	v		dine, dined, dines, dining
+fiance	n		fiance, fiances
+goo	n		goo
+governor	n		governor, governors
+lotion	n		lotion, lotions
+measure	v		measure, measured, measures, measuring
+modern	j		modern
+necklace	n		necklace, necklaces
+nor	fw		nor
+orgasm	n		orgasm, orgasms
+poetry	n		poetry
+reasonable	j		reasonable
+run	n		run, runs
+scam	n		scam, scams
+shift	n		shift, shifts
+sneaker	n		sneaker, sneakers
+straighten	v		straighten, straightened, straightening, straightens
+tap	v		tap, tapped, tapping, taps
+track	v		track, tracked, tracking, tracks
+unlike	fw		unlike
+bench	n		bench, benches
+blowjob	n		blowjob, blowjobs
+championship	n		championship, championships
+Coke	K		Coke
+darkness	n		darkness, darknesses
+diary	n		diary, diaries
+figure	n		figure, figures
+guilt	n		guilt, guilts
+horny	j		horny, hornier, horniest
+intimate	j		intimate
+laughter	n		laughter
+lend	v		lend, lending, lends, lent
+organization	n		organization, organizations
+outside	n		outside, outsides
+purple	j		purple, purpler, purplest
+rice	n		rice, rices
+seminar	n		seminar, seminars
+senior	j		senior
+shape	v		shape, shaped, shapes, shaping
+sheep	n		sheep
+sweat	n		sweat, sweats
+upside	n		upside, upsides
+vehicle	n		vehicle, vehicles
+seventy	m		seventy, seventies
+achieve	v		achieve, achieved, achieves, achieving
+addiction	n		addiction, addictions
+architecture	n		architecture, architectures
+certain	j		certain
+demon	n		demon, demons
+dry-cleaner	n		dry-cleaner, dry-cleaners
+dumbass	n		dumbass, dumbasses
+freezer	n		freezer, freezers
+guide	n		guide, guides
+harm	n		harm, harms
+honk	v		honk, honked, honking, honks
+install	v		install, installed, installing, installs
+mascot	n		mascot, mascots
+massive	j		massive
+metal	n		metal, metals
+nest	n		nest, nests
+nineteen	m		nineteen, nineteens
+possibility	n		possibility, possibilities
+praise	v		praise, praised, praises, praising
+prescription	n		prescription, prescriptions
+produce	v		produce, produced, produces, producing
+salmon	n		salmon, salmons
+surround	v		surround, surrounded, surrounding, surrounds
+tragedy	n		tragedy, tragedies
+trip	v		trip, tripped, tripping, trips
+troll	n		troll, trolls
+tune	v		tune, tuned, tunes, tuning
+wagon	n		wagon, wagons
+whisper	v		whisper, whispered, whispering, whispers
+yummy	j		yummy, yummier, yummiest
+ban	v		ban, banned, banning, bans
+bind	v		bind, binding, binds, bound
+brand-new	j		brand-new
+butterfly	n		butterfly, butterflies
+cast	n		cast, casts
+ceiling	n		ceiling, ceilings
+constantly	r		constantly
+elbow	n		elbow, elbows
+electricity	n		electricity
+exchange	n		exchange, exchanges
+grass	n		grass, grasses
+misunderstanding	n		misunderstanding, misunderstandings
+reunion	n		reunion, reunions
+rush	n		rush, rushes
+sacred	j		sacred
+sergeant	n		sergeant, sergeants
+solo	n		solo, soli, solos
+syrup	n		syrup, syrups
+therefore	fw		therefore
+timing	n		timing, timings
+where	fw		where
+whistle	n		whistle, whistles
+knight	n		knight, knights
+awful	r		awful
+ballet	n		ballet, ballets
+blade	n		blade, blades
+blast	n		blast, blasts
+celebration	n		celebration, celebrations
+cheesecake	n		cheesecake, cheesecakes
+communicate	v		communicate, communicated, communicates, communicating
+cough	n		cough, coughs
+cripple	v		cripple, crippled, cripples, crippling
+dozen	m		dozen, dozens
+fall	n		fall, falls
+following	j		following
+goddamn	u		goddamn, goddam
+heel	n		heel, heels
+hold	n		hold, holds
+lad	n		lad, lads
+noon	n		noon, noons
+onion	n		onion, onions
+pound	v		pound, pounded, pounding, pounds
+relieve	v		relieve, relieved, relieves, relieving
+saving	n		saving, savings
+scheme	n		scheme, schemes
+silence	n		silence, silences
+skate	v		skate, skated, skates, skating
+twenty-two	m		twenty-two
+volunteer	v		volunteer, volunteered, volunteering, volunteers
+application	n		application, applications
+cinnamon	n		cinnamon, cinnamons
+coconut	n		coconut, coconuts
+construction	n		construction, constructions
+curse	v		curse, cursed, curses, cursing
+Easter	K		Easter, Easters
+ex-girlfriend	n		ex-girlfriend, ex-girlfriends
+explore	v		explore, explored, explores, exploring
+frame	v		frame, framed, frames, framing
+highway	n		highway, highways
+imply	v		imply, implied, implies, implying
+pottery	n		pottery, potteries
+soak	v		soak, soaked, soaking, soaks
+sticker	n		sticker, stickers
+survivor	n		survivor, survivors
+task	n		task, tasks
+yoga	n		yoga
+beast	n		beast, beasts
+biology	n		biology, biologies
+carve	v		carve, carved, carves, carving
+destiny	n		destiny, destinies
+detention	n		detention, detentions
+direct	v		direct, directed, directing, directs
+drill	n		drill, drills
+firm	j		firm, firmer, firmest
+grill	v		grill, grilled, grilling, grills
+potential	j		potential
+rehearsal	n		rehearsal, rehearsals
+related	j		related
+ribbon	n		ribbon, ribbons
+spaghetti	n		spaghetti
+stress	v		stress, stressed, stresses, stressing
+stuffing	n		stuffing, stuffings
+surely	r		surely
+twenty-three	m		twenty-three
+drum	n		drum, drums
+accountant	n		accountant, accountants
+chill	v		chill, chilled, chilling, chills
+coaster	n		coaster, coasters
+conditioner	n		conditioner, conditioners
+cone	n		cone, cones
+deaf	j		deaf, deafer, deafest
+dismiss	v		dismiss, dismissed, dismisses, dismissing
+dive	v		dive, dived, dives, diving, dove
+error	n		error, errors
+file	v		file, filed, files, filing
+fly	n		fly, flies
+hers	fw		hers
+jewelry	n		jewelry, jewelries
+mercy	n		mercy, mercies
+naturally	r		naturally
+nickel	n		nickel, nickels
+object	n		object, objects
+scissors	n		scissors
+secretly	r		secretly
+smack	v		smack, smacked, smacking, smacks
+supportive	j		supportive
+suspect	n		suspect, suspects
+tick	v		tick, ticked, ticking, ticks
+waffle	n		waffle, waffles
+way	r		way
+wicked	j		wicked, wickeder, wickedest
+wisdom	n		wisdom, wisdoms
+woo	u		woo
+essay	n		essay, essays
+land	n		land, lands
+audition	v		audition, auditioned, auditioning, auditions
+butler	n		butler, butlers
+cash	v		cash, cashed, cashes, cashing
+deadly	j		deadly
+delicate	j		delicate
+document	n		document, documents
+emotionally	r		emotionally
+establish	v		establish, established, establishes, establishing
+flute	n		flute, flutes
+gorilla	n		gorilla, gorillas
+groom	n		groom, grooms
+horror	n		horror, horrors
+humanity	n		humanity, humanities
+maker	n		maker, makers
+martini	n		martini, martinis
+mud	n		mud, muds
+needy	j		needy, needier, neediest
+psychic	n		psychic, psychics
+reduce	v		reduce, reduced, reduces, reducing
+retarded	j		retarded
+return	n		return, returns
+rod	n		rod, rods
+rubber	n		rubber, rubbers
+rug	n		rug, rugs
+steer	v		steer, steered, steering, steers
+symbol	n		symbol, symbols
+testify	v		testify, testified, testifies, testifying
+thirsty	j		thirsty, thirstier, thirstiest
+traditional	j		traditional
+try	n		try, tries
+twin	j		twin
+succeed	v		succeed, succeeded, succeeding, succeeds
+mob	n		mob, mobs
+basic	j		basic
+behalf	n		behalf, behalves
+booty	n		booty, booties
+bridesmaid	n		bridesmaid, bridesmaids
+chore	n		chore, chores
+coin	n		coin, coins
+correct	v		correct, corrected, correcting, corrects
+crowded	j		crowded
+envelope	n		envelope, envelopes
+exciting	j		exciting
+greetings	u		greetings
+living	n		living, livings
+medication	n		medication, medications
+necessarily	r		necessarily
+organize	v		organize, organized, organizes, organizing
+overreact	v		overreact, overreacted, overreacting, overreacts
+pageant	n		pageant, pageants
+press	n		press, presses
+principle	n		principle, principles
+rabbi	n		rabbi, rabbis
+reward	v		reward, rewarded, rewarding, rewards
+sneeze	v		sneeze, sneezed, sneezes, sneezing
+tasty	j		tasty, tastier, tastiest
+tobacco	n		tobacco, tobaccoes, tobaccos
+volunteer	n		volunteer, volunteers
+whee	u		whee
+facility	n		facility, facilities
+skirt	n		skirt, skirts
+dedicate	v		dedicate, dedicated, dedicates, dedicating
+despite	fw		despite
+download	v		download, downloaded, downloading, downloads
+fetus	n		fetus, fetuses
+frighten	v		frighten, frightened, frightening, frightens
+grateful	j		grateful
+gravity	n		gravity, gravities
+hail	v		hail, hailed, hailing, hails
+handle	n		handle, handles
+hay	n		hay, hays
+hideous	j		hideous
+hobby	n		hobby, hobbies
+legally	r		legally
+lighting	n		lighting, lightings
+lobby	n		lobby, lobbies
+lung	n		lung, lungs
+musician	n		musician, musicians
+petty	j		petty, pettier, pettiest
+plot	n		plot, plots
+poison	v		poison, poisoned, poisoning, poisons
+presence	n		presence, presences
+promotion	n		promotion, promotions
+radioactive	j		radioactive
+relief	n		relief, reliefs
+resource	n		resource, resources
+sailor	n		sailor, sailors
+sober	j		sober, soberer, soberest
+sofa	n		sofa, sofas
+switch	n		switch, switches
+tavern	n		tavern, taverns
+toaster	n		toaster, toasters
+annual	j		annual
+bathe	v		bathe, bathed, bathes, bathing
+bully	v		bully, bullied, bullies, bullying
+burrito	n		burrito, burritos
+catalog	n		catalog, catalogs, catalogue, catalogues
+cheerleader	n		cheerleader, cheerleaders
+combination	n		combination, combinations
+combine	v		combine, combined, combines, combining
+complete	v		complete, completed, completes, completing
+conclusion	n		conclusion, conclusions
+cotton	n		cotton, cottons
+crab	n		crab, crabs
+damage	v		damage, damaged, damages, damaging
+erase	v		erase, erased, erases, erasing
+fairly	r		fairly
+fund	n		fund, funds
+hog	v		hog, hogged, hogging, hogs
+hurricane	n		hurricane, hurricanes
+July	K		July, Julys
+mansion	n		mansion, mansions
+motorcycle	n		motorcycle, motorcycles
+off	r		off
+pigeon	n		pigeon, pigeons
+politics	n		politics
+proper	j		proper, properer, properest
+qualify	v		qualify, qualified, qualifies, qualifying
+receptionist	n		receptionist, receptionists
+recover	v		recover, recovered, recovering, recovers
+release	n		release, releases
+sarcasm	n		sarcasm, sarcasms
+sheriff	n		sheriff, sheriffs
+shoo	u		shoo
+soy	n		soy, soya
+suspicious	j		suspicious
+sweaty	j		sweaty, sweatier, sweatiest
+technique	n		technique, techniques
+thigh	n		thigh, thighs
+toxic	j		toxic
+twenty-seven	m		twenty-seven
+uh-uh	u		uh-uh
+vest	n		vest, vests
+crib	n		crib, cribs
+amusement	n		amusement, amusements
+average	n		average, averages
+backpack	n		backpack, backpacks
+balance	n		balance, balances
+beverage	n		beverage, beverages
+boxer	n		boxer, boxers
+confession	n		confession, confessions
+deeply	r		deeply, deeplier, deepliest
+fabric	n		fabric, fabrics
+herpes	n		herpes, herpeses
+hobo	n		hobo, hoboes, hobos
+host	v		host, hosted, hosting, hosts
+hybrid	n		hybrid, hybrids
+increase	v		increase, increased, increases, increasing
+meth	n		meth, meths
+prevent	v		prevent, prevented, preventing, prevents
+prisoner	n		prisoner, prisoners
+protection	n		protection, protections
+queer	j		queer, queerer, queerest
+refresh	v		refresh, refreshed, refreshes, refreshing
+request	v		request, requested, requesting, requests
+shush	u		shush
+standard	j		standard
+strap	v		strap, strapped, strapping, straps
+tray	n		tray, trays
+type	v		type, typed, types, typing
+yuck	u		yuck
+vomit	v		vomit, vomited, vomiting, vomits
+academy	n		academy, academies
+anus	n		anus, anuses
+babysitter	n		babysitter, babysitters
+banner	n		banner, banners
+beneath	fw		beneath
+bid	v		bid, bade, bidden, bidding, bids
+bladder	n		bladder, bladders
+cult	n		cult, cults
+dealer	n		dealer, dealers
+flesh	n		flesh, fleshes
+fulfill	v		fulfill, fulfilled, fulfilling, fulfills
+heck	u		heck
+hint	n		hint, hints
+hump	v		hump, humped, humping, humps
+identify	v		identify, identified, identifies, identifying
+intimidate	v		intimidate, intimidated, intimidates, intimidating
+leather	n		leather, leathers
+list	v		list, listed, listing, lists
+madness	n		madness, madnesses
+merely	r		merely
+mole	n		mole, moles
+Nazi	K		Nazi, Nazis
+passionate	j		passionate
+post	n		post, posts
+program	v		program, programmed, programming, programs
+rap	n		rap
+recent	j		recent, recenter, recentest
+satellite	n		satellite, satellites
+shampoo	n		shampoo, shampoos
+share	n		share, shares
+sink	n		sink, sinks
+sleepy	j		sleepy, sleepier, sleepiest
+smug	j		smug, smugger, smuggest
+spray	v		spray, sprayed, spraying, sprays
+straw	n		straw, straws
+supermarket	n		supermarket, supermarkets
+tend	v		tend, tended, tending, tends
+twenty-one	m		twenty-one
+umbrella	n		umbrella, umbrellas
+wrestler	n		wrestler, wrestlers
+bud	n		bud, buds
+boner	n		boner, boners
+riot	n		riot, riots
+blast	v		blast, blasted, blasting, blasts
+chess	n		chess
+chin	n		chin, chins
+clip	n		clip, clips
+concept	n		concept, concepts
+core	n		core, cores
+deed	n		deed, deeds
+destruction	n		destruction, destructions
+display	n		display, displays
+DNA	abbr		DNA
+eighth	m		eighth, eighths
+eliminate	v		eliminate, eliminated, eliminates, eliminating
+goose	n		goose, geese
+homosexual	n		homosexual, homosexuals
+invention	n		invention, inventions
+marathon	n		marathon, marathons
+meaning	n		meaning, meanings
+minus	fw		minus, minuses
+ouch	u		ouch
+paperwork	n		paperwork
+physical	n		physical, physicals
+pilgrim	n		pilgrim, pilgrims
+pitch	n		pitch, pitches
+plug	v		plug, plugged, plugging, plugs
+psst	u		psst
+replacement	n		replacement, replacements
+review	v		review, reviewed, reviewing, reviews
+surrender	v		surrender, surrendered, surrendering, surrenders
+towards	fw		towards
+vacuum	n		vacuum, vacua, vacuums
+ahoy	u		ahoy
+board	v		board, boarded, boarding, boards
+crystal	n		crystal, crystals
+data	n		data
+done	j		done
+dryer	n		dryer, dryers
+editor	n		editor, editors
+evolve	v		evolve, evolved, evolves, evolving
+flow	n		flow, flows
+germ	n		germ, germs
+grace	n		grace, graces
+harsh	j		harsh, harsher, harshest
+intelligence	n		intelligence, intelligences
+jaw	n		jaw, jaws
+juicy	j		juicy, juicier, juiciest
+lipstick	n		lipstick, lipsticks
+luckily	r		luckily
+male	n		male, males
+medium	j		medium
+minority	n		minority, minorities
+overnight	r		overnight
+particularly	r		particularly
+payment	n		payment, payments
+scenario	n		scenario, scenarios
+scrub	v		scrub, scrubbed, scrubbing, scrubs
+shiny	j		shiny, shinier, shiniest
+thoughtful	j		thoughtful
+tops	n		tops
+tribe	n		tribe, tribes
+worthless	j		worthless
+retirement	n		retirement, retirements
+righty	j		righty
+absolute	j		absolute
+breeze	n		breeze, breezes
+9-1-1	m		9-1-1, 911
+adjustment	n		adjustment, adjustments
+adoption	n		adoption, adoptions
+anyhow	r		anyhow
+athlete	n		athlete, athletes
+burst	v		burst, bursted, bursting, bursts
+cocoa	n		cocoa, cocoas
+courtesy	n		courtesy, courtesies
+current	j		current
+dough	n		dough
+embrace	v		embrace, embraced, embraces, embracing
+fax	v		fax, faxed, faxes, faxing
+foolish	j		foolish
+locate	v		locate, located, locates, locating
+memo	n		memo, memos
+mentally	r		mentally
+minor	j		minor
+monitor	v		monitor, monitored, monitoring, monitors
+moo	v		moo, mooed, mooing, moos
+quote	v		quote, quoted, quotes, quoting
+raccoon	n		raccoon, raccoons, racoon, racoons
+seduce	v		seduce, seduced, seduces, seducing
+sleeve	n		sleeve, sleeves
+strangle	v		strangle, strangled, strangles, strangling
+sunshine	n		sunshine
+tickle	v		tickle, tickled, tickles, tickling
+tower	n		tower, towers
+troop	n		troop, troops
+use	n		use, uses
+volume	n		volume, volumes
+wingman	n		wingman, wingmen
+wonder	n		wonder, wonders
+wuss	n		wuss, wusses
+constant	j		constant
+cue	n		cue, cues
+acknowledge	v		acknowledge, acknowledged, acknowledges, acknowledging
+addition	n		addition, additions
+alarm	v		alarm, alarmed, alarming, alarms
+bass	n		bass, basses
+blessing	n		blessing, blessings
+businessman	n		businessman, businessmen
+classroom	n		classroom, classrooms
+clinic	n		clinic, clinics
+coward	n		coward, cowards
+driveway	n		driveway, driveways
+elect	v		elect, elected, electing, elects
+exchange	v		exchange, exchanged, exchanges, exchanging
+fist	n		fist, fists
+giant	n		giant, giants
+grown-up	n		grown-up, grown-ups
+indicate	v		indicate, indicated, indicates, indicating
+ingredient	n		ingredient, ingredients
+instance	n		instance, instances
+insult	n		insult, insults
+June	K		June, Junes
+lighten	v		lighten, lightened, lightening, lightens
+limit	v		limit, limited, limiting, limits
+mailman	n		mailman, mailmen
+massage	v		massage, massaged, massages, massaging
+meteor	n		meteor, meteors
+mop	v		mop, mopped, mopping, mops
+noble	j		noble, nobler, noblest
+opposite	j		opposite
+pajamas	n		pajamas
+physically	r		physically
+print	n		print, prints
+pro	n		pro, pros
+regarding	fw		regarding
+reverend	n		reverend, reverends
+root	v		root, rooted, rooting, roots
+ship	v		ship, shipped, shipping, ships
+slutty	j		slutty, sluttier, sluttiest
+sniff	v		sniff, sniffed, sniffing, sniffs
+spin	n		spin, spins
+swell	v		swell, swelled, swelling, swells, swollen
+thirty-one	m		thirty-one
+value	v		value, valued, values, valuing
+mushroom	n		mushroom, mushrooms
+advanced	j		advanced
+amuse	v		amuse, amused, amuses, amusing
+ancestor	n		ancestor, ancestors
+attic	n		attic, attics
+broccoli	n		broccoli, broccolis
+circumstance	n		circumstance, circumstances
+clothing	n		clothing, clothings
+decade	n		decade, decades
+disorder	n		disorder, disorders
+dungeon	n		dungeon, dungeons
+even	j		even, evener, evenest
+evolution	n		evolution, evolutions
+exception	n		exception, exceptions
+function	n		function, functions
+geek	n		geek, geeks
+glorious	j		glorious
+gossip	n		gossip, gossips
+happily	r		happily
+ID	abbr		ID, IDs
+March	K		March, Marches
+military	n		military, militaries
+nude	j		nude, nuder, nudest
+pan	n		pan, pans
+paradise	n		paradise, paradises
+pervert	n		pervert, perverts
+pet	v		pet, pets, petted, petting
+pinch	v		pinch, pinched, pinches, pinching
+pity	n		pity, pities
+rotten	j		rotten, rottener, rottenest
+seventh	m		seventh, sevenths
+similar	j		similar
+stand	n		stand, stands
+tractor	n		tractor, tractors
+tunnel	v		tunnel, tunneled, tunneling, tunnels
+vanilla	n		vanilla, vanillas
+violate	v		violate, violated, violates, violating
+wreck	v		wreck, wrecked, wrecking, wrecks
+zip	v		zip, zipped, zipping, zips
+bedtime	n		bedtime, bedtimes
+cape	n		cape, capes
+cost	n		cost, costs
+crossword	n		crossword, crosswords
+designer	n		designer, designers
+enormous	j		enormous
+extreme	j		extreme, extremer, extremest
+fragile	j		fragile
+genetic	j		genetic
+length	n		length, lengths
+lightning	n		lightning, lightnings
+magic	n		magic, magics
+magnificent	j		magnificent
+mankind	n		mankind
+marshmallow	n		marshmallow, marshmallows
+May	K		May, Mays
+meatball	n		meatball, meatballs
+messy	j		messy, messier, messiest
+mount	n		mount, mounts
+navy	n		navy, navies
+oppose	v		oppose, opposed, opposes, opposing
+passenger	n		passenger, passengers
+playground	n		playground, playgrounds
+possession	n		possession, possessions
+proposal	n		proposal, proposals
+psycho	n		psycho, psychos
+rainforest	n		rainforest, rainforests
+rap	v		rap, rapped, rapping, raps
+stereotype	n		stereotype, stereotypes
+sudden	j		sudden
+sunglasses	n		sunglasses
+temp	n		temp, temps
+thou	fw		thou
+urinal	n		urinal, urinals
+wah	u		wah
+Republican	K		Republican, Republicans
+abuse	v		abuse, abused, abuses, abusing
+adjust	v		adjust, adjusted, adjusting, adjusts
+approval	n		approval, approvals
+certificate	n		certificate, certificates
+coach	v		coach, coached, coaches, coaching
+complex	j		complex
+contestant	n		contestant, contestants
+drop	n		drop, drops
+era	n		era, eras
+exhibit	n		exhibit, exhibits
+fame	n		fame
+gene	n		gene, genes
+hop	v		hop, hopped, hopping, hops
+invisible	j		invisible
+kitten	n		kitten, kittens
+laptop	n		laptop, laptops
+maniac	n		maniac, maniacs
+myth	n		myth, myths
+needle	n		needle, needles
+patch	v		patch, patched, patches, patching
+prime	j		prime
+puke	v		puke, puked, pukes, puking
+rating	n		rating, ratings
+reserve	v		reserve, reserved, reserves, reserving
+root	n		root, roots
+round	j		round, rounder, roundest
+sarcastic	j		sarcastic
+shelf	n		shelf, shelves
+skeleton	n		skeleton, skeletons
+submit	v		submit, submits, submitted, submitting
+supervisor	n		supervisor, supervisors
+symptom	n		symptom, symptoms
+virus	n		virus, viruses
+weakness	n		weakness, weaknesses
+barrel	n		barrel, barrels
+applause	n		applause, applauses
+average	j		average
+boil	v		boil, boiled, boiling, boils
+brag	v		brag, bragged, bragging, brags
+buckle	v		buckle, buckled, buckles, buckling
+burglar	n		burglar, burglars
+caller	n		caller, callers
+carton	n		carton, cartons
+color	v		color, colored, coloring, colors
+donkey	n		donkey, donkeys
+environmental	j		environmental
+equal	j		equal
+expand	v		expand, expanded, expanding, expands
+flu	n		flu, flus
+forehead	n		forehead, foreheads
+greet	v		greet, greeted, greeting, greets
+illness	n		illness, illnesses
+injure	v		injure, injured, injures, injuring
+lifestyle	n		lifestyle, lifestyles
+objection	n		objection, objections
+outrage	n		outrage, outrages
+pasta	n		pasta, pastas
+practical	j		practical
+recess	n		recess, recesses
+recycle	v		recycle, recycled, recycles, recycling
+rehearse	v		rehearse, rehearsed, rehearses, rehearsing
+roast	n		roast, roasts
+salsa	n		salsa, salsas
+seventy-five	m		seventy-five
+shit	v		shit, shat, shits, shitted, shitting, shitten
+shred	v		shred, shredded, shredding, shreds
+sloppy	j		sloppy, sloppier, sloppiest
+somewhat	r		somewhat
+spray	n		spray, sprays
+suitcase	n		suitcase, suitcases
+take	n		take, takes
+tense	j		tense, tenser, tensest
+valley	n		valley, valleys
+web	n		web, webs
+entrance	n		entrance, entrances
+appetite	n		appetite, appetites
+association	n		association, associations
+attorney	n		attorney, attorneys
+bikini	n		bikini, bikinis
+bun	n		bun, buns
+clubhouse	n		clubhouse, clubhouses
+confront	v		confront, confronted, confronting, confronts
+contribute	v		contribute, contributed, contributes, contributing
+critic	n		critic, critics
+depressing	j		depressing
+dime	n		dime, dimes
+discovery	n		discovery, discoveries
+effective	j		effective
+excitement	n		excitement, excitements
+expectation	n		expectation, expectations
+eyebrow	n		eyebrow, eyebrows
+fluffy	j		fluffy, fluffier, fluffiest
+headache	n		headache, headaches
+independent	j		independent
+integrity	n		integrity, integrities
+karma	n		karma, karmas
+lizard	n		lizard, lizards
+logic	n		logic, logics
+Lord	K		Lord, Lords
+mug	v		mug, mugged, mugging, mugs
+plain	j		plain, plainer, plainest
+poet	n		poet, poets
+quietly	r		quietly
+relative	n		relative, relatives
+safely	r		safely
+shrink	n		shrink, shrinks
+slam	v		slam, slammed, slamming, slams
+suit	v		suit, suited, suiting, suits
+surprisingly	r		surprisingly
+testing	n		testing, testings
+throughout	fw		throughout
+tournament	n		tournament, tournaments
+twist	n		twist, twists
+wardrobe	n		wardrobe, wardrobes
+wrist	n		wrist, wrists
+nerve	n		nerve, nerves
+deposit	n		deposit, deposits
+trail	n		trail, trails
+collar	v		collar, collars
+bicycle	n		bicycle, bicycles
+ahem	u		ahem
+alike	r		alike
+allergy	n		allergy, allergies
+atheist	n		atheist, atheists
+chamber	n		chamber, chambers
+cheeseburger	n		cheeseburger, cheeseburgers
+conscience	n		conscience, consciences
+cuddle	v		cuddle, cuddled, cuddles, cuddling
+existence	n		existence, existences
+gallery	n		gallery, galleries
+instinct	n		instinct, instincts
+instruction	n		instruction, instructions
+loyal	j		loyal, loyaler, loyalest
+maintain	v		maintain, maintained, maintaining, maintains
+maintenance	n		maintenance
+meaningless	j		meaningless
+memorize	v		memorize, memorized, memorizes, memorizing
+missile	n		missile, missiles
+moist	j		moist, moister, moistest
+nag	v		nag, nagged, nagging, nags
+ninety-five	m		ninety-five
+paintball	n		paintball, paintballs
+pattern	n		pattern, patterns
+physicist	n		physicist, physicists
+pointless	j		pointless
+polish	v		polish, polished, polishes, polishing
+reading	n		reading, readings
+silence	u		silence
+sitcom	n		sitcom, sitcoms
+slight	j		slight, slighter, slightest
+softball	n		softball, softballs
+star	v		star, starred, starring, stars
+strip	v		strip, stripped, stripping, strips, stript
+temple	n		temple, temples
+torture	n		torture, tortured, tortures, torturing
+torture	v		torture, tortured, tortures, torturing
+wax	n		wax, waxes
+wooden	j		wooden, woodener, woodenest
+inner	j		inner, innermost
+elf	n		elf, elves
+claw	n		claw, claws
+layer	n		layer, layers
+refund	v		refund, refunds
+cycle	n		cycle, cycles
+mighty	r		mighty
+awareness	n		awareness
+baggage	n		baggage
+closing	j		closing
+cricket	n		cricket, crickets
+dear	n		dear, dears
+decorate	v		decorate, decorated, decorates, decorating
+definition	n		definition, definitions
+development	n		development, developments
+discipline	n		discipline, disciplines
+double	r		double
+ending	n		ending, endings
+entry	n		entry, entries
+explosion	n		explosion, explosions
+frozen	j		frozen
+guard	v		guard, guarded, guarding, guards
+hack	v		hack, hacked, hacking, hacks
+homemade	j		homemade
+hunter	n		hunter, hunters
+interest	v		interest, interested, interesting, interests
+kite	n		kite, kites
+master	v		master, mastered, mastering, masters
+meantime	n		meantime, meantimes
+mortgage	n		mortgage, mortgages
+nacho	n		nacho, nachos
+oho	u		oho
+pact	n		pact, pacts
+palace	n		palace, palaces
+password	n		password, passwords
+pledge	n		pledge, pledges
+pond	n		pond, ponds
+power	v		power, powered, powering, powers
+resolution	n		resolution, resolutions
+rig	v		rig, rigged, rigging, rigs
+sacrifice	v		sacrifice, sacrificed, sacrifices, sacrificing
+sector	n		sector, sectors
+steam	v		steam, steamed, steaming, steams
+sunset	n		sunset, sunsets
+superior	j		superior
+surgeon	n		surgeon, surgeons
+tease	v		tease, teased, teases, teasing
+thus	r		thus
+twenty-eight	m		twenty-eight
+vegetarian	n		vegetarian, vegetarians
+videotape	v		videotape, videotaped, videotapes, videotaping
+view	v		view, viewed, viewing, views
+wide	r		wide, wider, widest
+workout	n		workout, workouts
+wound	n		wound, wounds
+pyramid	n		pyramid, pyramids
+buffet	n		buffet, buffets
+antique	n		antique, antiques
+appeal	v		appeal, appealed, appealing, appeals
+arrangement	n		arrangement, arrangements
+base	n		base, bases
+blues	n		blues
+closure	n		closure, closures
+dramatic	j		dramatic
+generally	r		generally
+guinea	j		guinea
+hysterical	j		hysterical
+ill	j		ill
+lid	n		lid, lids
+method	n		method, methods
+outrageous	j		outrageous
+peel	v		peel, peeled, peeling, peels
+rash	n		rash, rashes
+sacrifice	n		sacrifice, sacrifices
+so-called	j		so-called
+sophisticated	j		sophisticated
+stool	n		stool, stools
+struggle	v		struggle, struggled, struggles, struggling
+subtle	j		subtle, subtler, subtlest
+suspend	v		suspend, suspended, suspending, suspends
+tension	n		tension, tensions
+water	v		water, watered, watering, waters
+wealthy	j		wealthy, wealthier, wealthiest
+spare	j		spare, sparer, sparest
+cushion	n		cushion, cushions
+rebel	n		rebel, rebels
+Mafia	K		Mafia
+aim	v		aim, aimed, aiming, aims
+auto	n		auto, autos
+bowel	n		bowel, bowels
+bug	v		bug, bugged, bugging, bugs
+bummer	n		bummer, bummers
+cater	v		cater, catered, catering, caters
+CEO	abbr		CEO, CEOs
+chubby	j		chubby, chubbier, chubbiest
+comfort	v		comfort, comforted, comforting, comforts
+conflict	n		conflict, conflicts
+convert	v		convert, converted, converting, converts
+dairy	n		dairy, dairies
+division	n		division, divisions
+donation	n		donation, donations
+edit	v		edit, edited, editing, edits
+expire	v		expire, expired, expires, expiring
+flash	v		flash, flashed, flashes, flashing
+flyer	n		flyer, flyers
+freaky	j		freaky, freakier, freakiest
+goods	n		goods
+hamster	n		hamster, hamsters
+honesty	n		honesty, honesties
+ignorant	j		ignorant
+inspiration	n		inspiration, inspirations
+masturbate	v		masturbate, masturbated, masturbates, masturbating
+melon	n		melon, melons
+metaphor	n		metaphor, metaphors
+midget	n		midget, midgets
+moral	j		moral
+motel	n		motel, motels
+net	n		net, nets
+one hundred fifty	m		one hundred fifty
+participate	v		participate, participated, participates, participating
+quarterback	n		quarterback, quarterbacks
+radiation	n		radiation, radiations
+raw	j		raw, rawer, rawest
+relate	v		relate, related, relates, relating
+resident	n		resident, residents
+seventy-two	m		seventy-two
+snuggle	v		snuggle, snuggled, snuggles, snuggling
+southern	j		southern, southernmost
+sticky	j		sticky, stickier, stickiest
+three-way	n		three-way, three-ways
+tin	n		tin, tins
+workplace	n		workplace, workplaces
+zoom	v		zoom, zoomed, zooming, zooms
+acting	n		acting
+spiritual	j		spiritual
+slot	n		slot, slots
+activate	v		activate, activated, activates, activating
+air	v		air, aired, airing, airs
+briefcase	n		briefcase, briefcases
+cologne	n		cologne, colognes
+competitive	j		competitive
+cross	n		cross, crosses
+depression	n		depression, depressions
+early	r		early, earlier, earliest
+extend	v		extend, extended, extending, extends
+fighter	n		fighter, fighters
+gently	r		gently
+gone	j		gone
+graduation	n		graduation, graduations
+grief	n		grief, griefs
+growth	n		growth, growths
+infect	v		infect, infected, infecting, infects
+latte	n		latte, lattes
+leak	n		leak, leaks
+logical	j		logical
+lure	v		lure, lured, lures, luring
+macaroni	n		macaroni, macaronis
+millennium	n		millennium, millennia, millenniums
+ninety-nine	m		ninety-nine
+olive	n		olive, olives
+ordinary	j		ordinary
+outer	j		outer, outermost
+oxygen	n		oxygen, oxygens
+patient	j		patient, patienter, patientest
+peaceful	j		peaceful
+phony	n		phony, phoney, phoneys, phonies
+protocol	n		protocol, protocols
+realistic	j		realistic
+recital	n		recital, recitals
+remarkable	j		remarkable
+sabotage	v		sabotage, sabotaged, sabotages, sabotaging
+sadly	r		sadly
+senior	n		senior, seniors
+sparkle	v		sparkle, sparkled, sparkles, sparkling
+thirty-two	m		thirty-two
+tow	v		tow, towed, towing, tows
+vulnerable	j		vulnerable
+waters	n		waters
+welcome	n		welcome, welcomes
+wolf	n		wolf, wolves
+wreck	n		wreck, wrecks
+yum	u		yum
+loaf	v		loaf, loaves
+perfume	v		perfume, perfumes
+bare	j		bare, barer, barest
+resume	n		resume, resumes
+scar	n		scar, scars
+bang	u		bang
+address	v		address, addressed, addresses, addressing
+agenda	n		agenda, agendas
+assign	v		assign, assigned, assigning, assigns
+autograph	n		autograph, autographs
+await	v		await, awaited, awaiting, awaits
+billionaire	n		billionaire, billionaires
+bookstore	n		bookstore, bookstores
+buyer	n		buyer, buyers
+charade	n		charade, charades
+collapse	v		collapse, collapsed, collapses, collapsing
+conditioning	n		conditioning, conditionings
+consequence	n		consequence, consequences
+crooked	j		crooked
+cultural	j		cultural
+dating	n		dating, datings
+December	K		December, Decembers
+deli	n		deli, delis
+examine	v		examine, examined, examines, examining
+fry	v		fry, fried, fries, frying
+grown	j		grown
+hormone	n		hormone, hormones
+hush	u		hush
+insecure	j		insecure
+intention	n		intention, intentions
+international	j		international
+karaoke	n		karaoke, karaokes
+line	v		line, lined, lines, lining
+maple	n		maple, maples
+one thousand one hundred	m		one thousand one hundred
+pose	v		pose, posed, poses, posing
+psychiatrist	n		psychiatrist, psychiatrists
+repair	n		repair, repairs
+shotgun	n		shotgun, shotguns
+steady	j		steady, steadier, steadiest
+strategy	n		strategy, strategies
+tempt	v		tempt, tempted, tempting, tempts
+vet	n		vet, vets
+witness	v		witness, witnessed, witnesses, witnessing
+yikes	u		yikes
+hood	n		hood, hoods
+dawn	n		dawn, dawns
+motor	n		motor, motors
+tent	n		tent, tents
+tumor	n		tumor, tumors
+bathtub	n		bathtub, bathtubs
+bitch	v		bitch, bitched, bitches, bitching
+broad	j		broad, broader, broadest
+brutal	j		brutal
+buzz	v		buzz, buzzed, buzzes, buzzing
+campaign	n		campaign, campaigns
+conduct	v		conduct, conducted, conducting, conducts
+copier	n		copier, copiers
+cranky	j		cranky, crankier, crankiest
+eternal	j		eternal
+foam	n		foam, foams
+FYI	abbr		FYI
+google	v		google, googles, googling, googled
+greedy	j		greedy, greedier, greediest
+hiya	u		hiya
+kisser	n		kisser, kissers
+lava	n		lava, lavas
+like	n		like, likes
+loosen	v		loosen, loosened, loosening, loosens
+Lord	u		Lord
+mailbox	n		mailbox, mailboxes
+naive	j		naive, naiver, naivest
+November	K		November, Novembers
+particle	n		particle, particles
+perspective	n		perspective, perspectives
+plug	n		plug, plugs
+privilege	n		privilege, privileges
+resolve	v		resolve, resolved, resolves, resolving
+scarf	n		scarf, scarfs, scarves
+start	n		start, starts
+trainer	n		trainer, trainers
+unable	j		unable
+unacceptable	j		unacceptable
+unfortunate	j		unfortunate
+update	n		update, updates
+volcano	n		volcano, volcanoes, volcanos
+weed	n		weed, weeds
+worthy	j		worthy, worthier, worthiest
+vault	n		vault, vaults
+permanent	j		permanent
+gag	n		gag, gags
+addicted	j		addicted
+bah	u		bah
+balance	v		balance, balanced, balances, balancing
+bitter	j		bitter, bitterer, bitterest
+boo	v		boo, booed, booing, boos
+braces	n		braces
+cashmere	n		cashmere, cashmeres
+chimp	n		chimp, chimps
+comfort	n		comfort, comforts
+communist	n		communist, communists
+consultant	n		consultant, consultants
+criticize	v		criticize, criticized, criticizes, criticizing
+cutie	n		cutie, cutey, cuteys, cuties
+decaf	n		decaf, decaff, decaffs, decafs
+demonstrate	v		demonstrate, demonstrated, demonstrates, demonstrating
+denial	n		denial, denials
+distraction	n		distraction, distractions
+dunk	v		dunk, dunked, dunking, dunks
+edition	n		edition, editions
+embarrassment	n		embarrassment, embarrassments
+extension	n		extension, extensions
+Frisbee	K		Frisbee, Frisbees
+grind	v		grind, grinding, grinds, ground
+hairy	j		hairy, hairier, hairiest
+handy	j		handy, handier, handiest
+humble	j		humble, humbler, humblest
+juggle	v		juggle, juggled, juggles, juggling
+kit	n		kit, kits
+lift	n		lift, lifts
+loyalty	n		loyalty, loyalties
+lyric	n		lyric, lyrics
+maestro	n		maestro, maestri, maestros
+margarita	n		margarita, margaritas
+molest	v		molest, molested, molesting, molests
+occasionally	r		occasionally
+overwhelm	v		overwhelm, overwhelmed, overwhelming, overwhelms
+pee	n		pee, pees
+pharmacy	n		pharmacy, pharmacies
+preserve	v		preserve, preserved, preserves, preserving
+properly	r		properly
+restroom	n		restroom, restrooms
+secure	j		secure, securer, securest
+settlement	n		settlement, settlements
+sundae	n		sundae, sundaes
+Thai	K		Thai
+toad	n		toad, toads
+trailer	n		trailer, trailers
+transform	v		transform, transformed, transforming, transforms
+trust	n		trust, trusts
+uterus	n		uterus, uteri, uteruses
+violation	n		violation, violations
+weekly	j		weekly
+blog	n		blog, blogs
+flying	j		flying
+advise	v		advise, advised, advises, advising
+altar	n		altar, altars
+assembly	n		assembly, assemblies
+bath	v		bath, bathed, bathing, baths
+beaver	n		beaver, beavers
+blazer	n		blazer, blazers
+compromise	v		compromise, compromised, compromises, compromising
+conspiracy	n		conspiracy, conspiracies
+critical	j		critical
+devastated	j		devastated
+disappointment	n		disappointment, disappointments
+drawing	n		drawing, drawings
+dumpster	n		dumpster, dumpsters
+feather	n		feather, feathers
+feature	v		feature, featured, features, featuring
+furious	j		furious
+goddess	n		goddess, goddesses
+housekeeper	n		housekeeper, housekeepers
+immature	j		immature
+jackpot	n		jackpot, jackpots
+janitor	n		janitor, janitors
+jungle	n		jungle, jungles
+Korean	K		Korean, Koreans
+lasagna	n		lasagna, lasagnas, lasagne, lasagnes
+liberty	n		liberty, liberties
+opponent	n		opponent, opponents
+penguin	n		penguin, penguins
+photographer	n		photographer, photographers
+process	v		process, processed, processes, processing
+psychic	j		psychic
+puffy	j		puffy, puffier, puffiest
+quote	n		quote, quotes
+racket	n		racket, rackets, racquet, racquets
+region	n		region, regions
+robe	n		robe, robes
+sea	j		sea
+sew	v		sew, sewed, sewing, sewn, sews
+shatter	v		shatter, shattered, shattering, shatters
+sickness	n		sickness
+sidekick	n		sidekick, sidekicks
+skank	n		skank, skanks
+spice	n		spice, spices
+starter	n		starter, starters
+stir	v		stir, stirred, stirring, stirs
+structure	n		structure, structures
+sub	n		sub, subs
+tampon	n		tampon, tampons
+touchdown	n		touchdown, touchdowns
+pimp	n		pimp, pimps
+brief	j		brief, briefer, briefest
+anxiety	n		anxiety, anxieties
+approach	n		approach, approaches
+bay	n		bay, bays
+beat	n		beat, beats
+buzz	n		buzz, buzzes
+chemistry	n		chemistry, chemistries
+desperately	r		desperately
+diabetes	n		diabetes
+diarrhea	n		diarrhea, diarrheas
+dictionary	n		dictionary, dictionaries
+doorman	n		doorman, doormen
+exploit	v		exploit, exploited, exploiting, exploits
+fatty	n		fatty, fatties
+fluid	n		fluid, fluids
+forty-two	m		forty-two
+funky	j		funky, funkier, funkiest
+gender	n		gender, genders
+glitter	n		glitter, glitters
+harass	v		harass, harassed, harasses, harassing
+hen	n		hen, hens
+improv	n		improv, improvs
+interfere	v		interfere, interfered, interferes, interfering
+irony	n		irony, ironies
+married	j		married
+novelty	n		novelty, novelties
+phew	u		phew
+phony	j		phony, phoney, phonier, phoniest
+previous	j		previous
+rehab	n		rehab, rehabs
+reindeer	n		reindeer, reindeers
+reminder	n		reminder, reminders
+rescue	n		rescue, rescues
+resent	v		resent, resented, resenting, resents
+rodeo	n		rodeo, rodeos
+round	v		round, rounded, rounding, rounds
+severe	j		severe, severer, severest
+slippery	j		slippery, slipperier, slipperiest
+smoker	n		smoker, smokers
+spooky	j		spooky, spookier, spookiest
+ta-da	u		ta-da, tada, ta-dah
+tap	n		tap, taps
+terror	n		terror, terrors
+thirty-eight	m		thirty-eight
+transplant	n		transplant, transplants
+villain	n		villain, villains
+well	n		well, wells
+whatsoever	fw		whatsoever
+stunt	v		stunt, stunts
+dock	n		dock, docks
+vomit	n		vomit
+a.k.a.	abbr		AKA, a/k/a, A.K.A., a.k.a., aka
+accurate	j		accurate
+alter	v		alter, altered, altering, alters
+ash	n		ash, ashes
+authentic	j		authentic
+basis	n		basis, bases, baseis
+booger	n		booger, boogers
+broken	j		broken
+chemical	n		chemical, chemicals
+clap	v		clap, clapped, clapping, claps
+closely	r		closely, closelier, closeliest 
+commissioner	n		commissioner, commissioners
+communication	n		communication, communications
+drive	n		drive, drives
+Dutch	K		Dutch
+engineer	n		engineer, engineers
+fax	n		fax, faxes
+federal	j		federal
+fetch	v		fetch, fetched, fetches, fetching
+forty-eight	m		forty-eight
+fried	j		fried
+glory	n		glory, glories
+godfather	n		godfather, godfathers
+harmless	j		harmless
+hurry	n		hurry, hurries
+importantly	r		importantly
+lounge	n		lounge, lounges
+major	n		major, majored, majoring, majorly, majors
+milkshake	n		milkshake, milkshakes
+mutant	n		mutant, mutants
+near	j		near, nearer, nearest
+negotiate	v		negotiate, negotiated, negotiates, negotiating
+notebook	n		notebook, notebooks
+outlet	n		outlet, outlets
+paycheck	n		paycheck, paychecks
+prop	n		prop, props
+quantum	n		quantum, quanta
+range	n		range, ranges
+sane	j		sane, saner, sanest
+saxophone	n		saxophone, saxophones
+smiley	n		smiley, smilies, smileys
+solar	j		solar
+spaceship	n		spaceship, spaceships
+stem	n		stem, stems
+sting	v		sting, stinging, stings, stung
+storage	n		storage
+suite	n		suite, suites
+trade	n		trade, trades
+unlock	v		unlock, unlocked, unlocking, unlocks
+urban	j		urban
+wacky	j		wacky, wackier, wackiest, whacky, whackier, whackiest
+warrior	n		warrior, warriors
+Congress	K		Congress
+adore	v		adore, adored, adores, adoring
+aggressive	j		aggressive
+balcony	n		balcony, balconies
+beam	n		beam, beams
+cappuccino	n		cappuccino, cappuccinos
+charm	n		charm, charms
+cock	n		cock, cocks
+consume	v		consume, consumed, consumes, consuming
+crank	v		crank, cranked, cranking, cranks
+duck	v		duck, ducked, ducking, ducks
+European	K		European, Europeans
+fatso	n		fatso, fatsos
+fiction	n		fiction, fictions
+headquarters	n		headquarters
+holder	n		holder, holders
+income	n		income, incomes
+ink	n		ink, inks
+instrument	n		instrument, instruments
+jinx	v		jinx, jinxed, jinxes, jinxing
+kindly	r		kindly
+liquid	n		liquid, liquids
+lump	n		lump, lumps
+magnet	n		magnet, magnets
+mail	v		mail, mailed, mailing, mails
+marketing	n		marketing, marketings
+originally	r		originally
+pfft	u		pfft
+piggy	n		piggy, piggies
+pineapple	n		pineapple, pineapples
+poo	n		poo, poos
+porch	n		porch, porches
+predict	v		predict, predicted, predicting, predicts
+priceless	j		priceless
+priority	n		priority, priorities
+public	n		public, publics
+ramp	n		ramp, ramps
+receipt	n		receipt, receipts
+rusty	j		rusty, rustier, rustiest
+sandal	n		sandal, sandals
+seize	v		seize, seized, seizes, seizing
+servant	n		servant, servants
+shrink	v		shrink, shrank, shrinking, shrinks, shrunk, shrunken
+sidewalk	n		sidewalk, sidewalks
+significant	j		significant
+slaughter	v		slaughter, slaughtered, slaughtering, slaughters
+spine	n		spine, spines
+stubborn	j		stubborn, stubborner, stubbornest
+stumble	v		stumble, stumbled, stumbles, stumbling
+trouble	v		trouble, troubled, troubles, troubling
+upset	v		upset, upsets, upsetting
+urge	n		urge, urges
+urgent	j		urgent
+veal	n		veal, veals
+wink	v		wink, winked, winking, winks
+notch	n		notch, notches
+scum	n		scum, scums
+sewer	n		sewer, sewers
+bargain	n		bargain, bargains
+driving	n		driving
+remark	n		remark, remarks
+abort	v		abort, aborted, aborting, aborts
+active	j		active
+aid	n		aid, aids
+aspirin	n		aspirin, aspirins
+bakery	n		bakery, bakeries
+biggie	n		biggy, biggie, biggies
+bold	j		bold, bolder, boldest
+bomb	v		bomb, bombed, bombing, bombs
+brat	n		brat, brats
+cemetery	n		cemetery, cemeteries
+cleanse	v		cleanse, cleansed, cleanses, cleansing
+colleague	n		colleague, colleagues
+colon	n		colon, colons
+confusion	n		confusion, confusions
+congratulate	v		congratulate, congratulated, congratulates, congratulating
+contact	v		contact, contacted, contacting, contacts
+context	n		context, contexts
+creeps	n		creeps
+demand	n		demand, demands
+dull	j		dull, duller, dullest
+ego	n		ego, egos
+fog	n		fog, fogs
+fuzzy	j		fuzzy, fuzzier, fuzziest
+individual	n		individual, individuals
+insensitive	j		insensitive
+investigation	n		investigation, investigations
+investor	n		investor, investors
+irresponsible	j		irresponsible
+knit	v		knit, knits, knitted, knitting
+meter	n		meter, meters
+nominate	v		nominate, nominated, nominates, nominating
+oatmeal	n		oatmeal
+omelet	n		omelet, omelets, omelette, omelettes
+overcome	v		overcome, overcame, overcomes, overcoming
+plaque	n		plaque, plaques
+pursue	v		pursue, pursued, pursues, pursuing
+reflect	v		reflect, reflected, reflecting, reflects
+relation	n		relation, relations
+rep	n		rep, reps
+retard	n		retard, retards
+seat	v		seat, seated, seating, seats
+shack	n		shack, shacks
+sincere	j		sincere, sincerer, sincerest
+slice	v		slice, sliced, slices, slicing
+snap	u		snap
+spell	n		spell, spells
+theft	n		theft, thefts
+tricky	j		tricky, trickier, trickiest
+tummy	n		tummy, tummies
+twenty-six	m		twenty-six
+undo	v		undo, undid, undoes, undoing, undone
+unnecessary	j		unnecessary
+unpleasant	j		unpleasant
+vase	n		vase, vases
+waist	n		waist, waists
+IQ	abbr		IQ, IQs
+swan	n		swan, swans
+premiere	n		premiere, premieres
+thunder	n		thunder, thunders
+bizarre	j		bizarre
+cliff	n		cliff, cliffs
+comb	v		comb, combed, combing, combs
+curl	v		curl, curled, curling, curls
+disable	v		disable, disabled, disables, disabling
+district	n		district, districts
+emerge	v		emerge, emerged, emerges, emerging
+emperor	n		emperor, emperors
+endless	j		endless
+fantasize	v		fantasize, fantasized, fantasizes, fantasizing
+folk	n		folk, folks
+fortunately	r		fortunately
+forward	v		forward, forwarded, forwarding, forwards
+gap	n		gap, gaps
+goggles	n		goggles
+handshake	n		handshake, handshakes
+illusion	n		illusion, illusions
+infection	n		infection, infections
+influence	n		influence, influences
+liberal	j		liberal
+monitor	n		monitor, monitors
+mutual	j		mutual
+nun	n		nun, nuns
+object	v		object, objected, objecting, objects
+p.m.	abbr		p.m., pm, PM, P.M.
+patience	n		patience
+pickup	n		pickup, pickups
+portrait	n		portrait, portraits
+possess	v		possess, possessed, possesses, possessing
+rabies	n		rabies
+redneck	n		redneck, rednecks
+regard	n		regard, regards
+relevant	j		relevant
+restrain	v		restrain, restrained, restraining, restrains
+satisfaction	n		satisfaction, satisfactions
+secondly	r		secondly
+single	n		single, singles
+sip	n		sip, sips
+sponsor	v		sponsor, sponsored, sponsoring, sponsors
+sprinkles	n		sprinkles
+steel	n		steel, steels
+subtitle	n		subtitle, subtitles
+tackle	v		tackle, tackled, tackles, tackling
+tacky	j		tacky, tackier, tackiest
+territory	n		territory, territories
+tourist	n		tourist, tourists
+tremendous	j		tremendous
+trim	v		trim, trimmed, trimming, trims
+tux	n		tux, tuxes
+valentine	n		valentine, valentines
+vegan	n		vegan, vegans
+womb	n		womb, wombs
+institute	n		institute, institutes
+paw	n		paw, paws
+absence	n		absence, absences
+acceptable	j		acceptable
+apart	j		apart
+assemble	v		assemble, assembled, assembles, assembling
+assistance	n		assistance
+back	v		back, backed, backing, backs
+bluff	v		bluff, bluffed, bluffing, bluffs
+bribe	v		bribe, bribed, bribes, bribing
+bum	v		bum, bummed, bumming, bums
+conceive	v		conceive, conceived, conceives, conceiving
+diner	n		diner, diners
+donor	n		donor, donors
+drill	v		drill, drilled, drilling, drills
+expel	v		expel, expelled, expelling, expels
+finals	n		finals
+flow	v		flow, flowed, flowing, flows
+garlic	n		garlic, garlics
+golf	v		golf, golfed, golfing, golfs
+groin	n		groin, groins
+handful	n		handful, handfuls
+hike	v		hike, hiked, hikes, hiking
+importance	n		importance, importances
+intimacy	n		intimacy, intimacies
+inventor	n		inventor, inventors
+mentor	n		mentor, mentors
+mummy	n		mummy, mummies
+ninth	n		ninth, ninths
+occupy	v		occupy, occupied, occupies, occupying
+pamphlet	n		pamphlet, pamphlets
+pause	v		pause, paused, pauses, pausing
+pretentious	j		pretentious
+ranch	n		ranch, ranches
+reverse	j		reverse
+rooster	n		rooster, roosters
+scramble	v		scramble, scrambled, scrambles, scrambling
+scrape	v		scrape, scraped, scrapes, scraping
+sensation	n		sensation, sensations
+shuttle	n		shuttle, shuttles
+stall	v		stall, stalled, stalling, stalls
+storm	v		storm, stormed, storming, storms
+summon	v		summon, summoned, summoning, summons
+tad	n		tad, tads
+tan	v		tan, tanned, tanning, tans
+tango	n		tango, tangos, tangoes
+teeny	j		teeny, teenier, teeniest
+tenth	m		tenth, tenths
+thirty-six	m		thirty-six
+thrill	n		thrill, thrills
+trash	v		trash, trashed, trashes, trashing
+twenty-nine	m		twenty-nine
+unexpected	j		unexpected
+unicorn	n		unicorn, unicorns
+unknown	j		unknown
+unpack	v		unpack, unpacked, unpacking, unpacks
+useful	j		useful
+variety	n		variety, varieties
+vicious	j		vicious
+voter	n		voter, voters
+warning	n		warning, warnings
+writing	n		writing, writings
+photograph	n		photograph, photographs
+jerky	n		jerky
+manure	n		manure, manures
+razor	n		razor, razors
+animate	v		animate, animated, animates, animating
+ATM	abbr		ATM, ATMs
+atmosphere	n		atmosphere, atmospheres
+boundary	n		boundary, boundaries
+cardboard	n		cardboard, cardboards
+cherish	v		cherish, cherished, cherishes, cherishing
+civilization	n		civilization, civilizations
+commander	n		commander, commanders
+conquer	v		conquer, conquered, conquering, conquers
+convenience	n		convenience, conveniences
+cook	n		cook, cooks
+cram	v		cram, crammed, cramming, crams
+deadline	n		deadline, deadlines
+detector	n		detector, detectors
+dresser	n		dresser, dressers
+elegant	j		elegant
+empire	n		empire, empires
+extraordinary	j		extraordinary
+grandson	n		grandson, grandsons
+helpless	j		helpless
+hike	n		hike, hikes
+historical	j		historical
+homeless	n		homeless
+hottie	n		hottie, hotties
+identical	j		identical
+initiate	v		initiate, initiated, initiates, initiating
+investigate	v		investigate, investigated, investigates, investigating
+itch	v		itch, itched, itches, itching
+Jell-O	K		Jell-O
+juvenile	j		juvenile
+lack	v		lack, lacked, lacking, lacks
+Latin	K		Latin
+luggage	n		luggage
+mannequin	n		mannequin, mannequins
+motivate	v		motivate, motivated, motivates, motivating
+niece	n		niece, nieces
+passport	n		passport, passports
+pharmacist	n		pharmacist, pharmacists
+pitcher	n		pitcher, pitchers
+planetarium	n		planetarium, planetaria, planetariums
+poisoning	n		poisoning, poisonings
+policeman	n		policeman, policemen
+precisely	r		precisely
+profile	n		profile, profiles
+reconsider	v		reconsider, reconsidered, reconsidering, reconsiders
+ritual	n		ritual, rituals
+robbery	n		robbery, robberies
+self-esteem	n		self-esteem
+semen	n		semen
+six-pack	n		six-pack, six-packs
+sleigh	n		sleigh, sleighs
+spontaneous	j		spontaneous
+stat	n		stat, stats
+stunning	j		stunning
+supper	n		supper, suppers
+tab	n		tab, tabs
+thirty-four	m		thirty-four
+thirty-seven	m		thirty-seven
+toast	v		toast, toasted, toasting, toasts
+tolerate	v		tolerate, tolerated, tolerates, tolerating
+translate	v		translate, translated, translates, translating
+tuxedo	n		tuxedo, tuxedoes, tuxedos
+wand	n		wand, wands
+wipe	n		wipe, wipes
+dimension	n		dimension, dimensions
+serial	j		serial
+toll	n		toll, tolls
+affection	n		affection, affections
+African-American	K		African-American, African-Americans
+anchor	v		anchor, anchors
+anthropology	n		anthropology
+atom	n		atom, atoms
+author	v		author, authors
+blend	v		blend, blended, blending, blends, blent
+blink	v		blink, blinked, blinking, blinks
+blonde	n		blonde, blondes
+brakes	n		brakes
+breed	v		breed, bred, breeding, breeds
+brochure	n		brochure, brochures
+clay	n		clay
+coin	v		coin, coined, coining, coins
+coitus	n		coitus
+correction	n		correction, corrections
+curly	j		curly, curlier, curliest
+custody	n		custody
+direct	j		direct, directer, directest
+diversity	n		diversity, diversities
+dodge	v		dodge, dodged, dodges, dodging
+drain	v		drain, drained, draining, drains
+dye	v		dye, dyed, dyeing, dyes
+dynamite	n		dynamite, dynamites
+equation	n		equation, equations
+errand	n		errand, errands
+exclusive	j		exclusive
+halftime	n		halftime, halftimes
+hearing	n		hearing, hearings
+hoop	n		hoop, hoops
+hunk	n		hunk, hunks
+invade	v		invade, invaded, invades, invading
+invasion	n		invasion, invasions
+jealousy	n		jealousy, jealousies
+jingle	v		jingle, jingled, jingles, jingling
+judgmental	j		judgmental, judgemental
+kingdom	n		kingdom, kingdoms
+label	v		label, labeled, labeling, labels
+lollipop	n		lollipop, lollipops, lollypop, lollypops
+lying	n		lying, lyings
+manipulate	v		manipulate, manipulated, manipulates, manipulating
+max	n		max, maxes
+mechanic	n		mechanic, mechanics
+mode	n		mode, modes
+narrow	v		narrow, narrowed, narrowing, narrows
+oath	n		oath, oaths
+odor	n		odor, odors
+outstanding	j		outstanding
+owl	n		owl, owls
+pope	n		pope, popes
+pursuit	n		pursuit, pursuits
+rely	v		rely, relied, relies, relying
+reputation	n		reputation, reputations
+restore	v		restore, restored, restores, restoring
+rhyme	v		rhyme, rhymed, rhymes, rhyming
+rum	n		rum, rums
+scoop	n		scoop, scoops
+screw	n		screw, screws
+scrotum	n		scrotum, scrota, scrotums
+spoiler	n		spoiler, spoilers
+superstar	n		superstar, superstars
+surface	n		surface, surfaces
+teens	n		teens
+tweet	v		tweet, tweeted, tweeting, tweets
+two thousand	m		two thousand
+undercover	j		undercover
+veteran	n		veteran, veterans
+viewer	n		viewer, viewers
+wax	v		wax, waxed, waxes, waxing
+whine	v		whine, whined, whines, whining
+windshield	n		windshield, windshields
+bait	n		bait, baits
+epic	j		epic
+working	j		working
+shovel	n		shovel, shovels
+execute	v		execute, executed, executes, executing
+experiment	v		experiment, experimented, experimenting, experiments
+fireplace	n		fireplace, fireplaces
+flee	v		flee, fled, fleeing, flees
+flood	n		flood, floods
+half-hour	n		half-hour, half-hours
+heritage	n		heritage, heritages
+housewife	n		housewife, housewives
+instructor	n		instructor, instructors
+leftover	n		leftover, leftovers
+lieutenant	n		lieutenant, lieutenants
+lovable	j		lovable
+mayonnaise	n		mayonnaise, mayonnaises
+microphone	n		microphone, microphones
+nudity	n		nudity
+obligation	n		obligation, obligations
+obsession	n		obsession, obsessions
+patrol	n		patrol, patrols
+salty	j		salty, saltier, saltiest
+schnapps	n		schnapps, schnaps
+setup	n		setup, setups
+shortly	r		shortly
+sour	j		sour, sourer, sourest
+spectacular	j		spectacular
+steroid	n		steroid, steroids
+stomp	v		stomp, stomps, stomped, stomping
+survival	n		survival, survivals
+sweatshirt	n		sweatshirt, sweatshirts
+swell	j		swell
+theirs	fw		theirs
+traitor	n		traitor, traitors
+uptight	j		uptight
+wait	n		wait, waits
+arrival	n		arrival, arrivals
+autograph	v		autograph, autographed, autographing, autographs
+babysit	v		babysit, babysat, babysits, babysitting
+backstage	r		backstage
+bond	n		bond, bonds
+boogie	n		boogie, boogies
+busboy	n		busboy, busboys
+buttocks	n		buttocks
+camel	n		camel, camels
+cattle	n		cattle
+chalk	n		chalk, chalks
+cheater	n		cheater, cheaters
+clone	n		clone, clones
+cobra	n		cobra, cobras
+contribution	n		contribution, contributions
+cough	v		cough, coughed, coughing, coughs
+devote	v		devote, devoted, devotes, devoting
+dip	v		dip, dipped, dipping, dips
+doodle	v		doodle, doodled, doodles, doodling
+ease	v		ease, eased, eases, easing
+erection	n		erection, erections
+harm	v		harm, harmed, harming, harms
+ideal	j		ideal
+lease	n		lease, leases
+legendary	j		legendary
+absurd	j		absurd, absurder, absurdest
+additional	j		additional
+advertise	v		advertise, advertised, advertises, advertising
+appetizer	n		appetizer, appetizers
+attraction	n		attraction, attractions
+blow	n		blow, blows
+brick	n		brick, bricks
+canned	j		canned
+caterer	n		caterer, caterers
+center	j		center
+chilly	j		chilly, chillier, chilliest
+classmate	n		classmate, classmates
+conclude	v		conclude, concluded, concludes, concluding
+consult	v		consult, consulted, consulting, consults
+correctly	r		correctly
+cozy	j		cozy, cozier, coziest
+curiosity	n		curiosity, curiosities
+dorm	n		dorm, dorms
+educate	v		educate, educated, educates, educating
+educational	j		educational
+enthusiasm	n		enthusiasm, enthusiasms
+filth	n		filth
+fitness	n		fitness
+forgiveness	n		forgiveness
+foul	n		foul, fouls
+genitals	n		genitals
+goddamned	j		goddamned
+guess	n		guess, guesses
+gutter	n		gutter, gutters
+heroin	n		heroin
+horribly	r		horribly
+household	n		household, households
+HR	abbr		HR
+infinite	j		infinite
+inject	v		inject, injected, injecting, injects
+leaf	n		leaf, leaves
+leap	v		leap, leaped, leaping, leaps, leapt
+leap	n		leap, leaps
+link	n		link, links
+loving	j		loving
+manly	j		manly, manlier, manliest
+many	j		many
+masterpiece	n		masterpiece, masterpieces
+obnoxious	j		obnoxious
+Olympic	K		Olympic
+opener	n		opener, openers
+orientation	n		orientation, orientations
+origin	n		origin, origins
+orphan	n		orphan, orphans
+penalty	n		penalty, penalties
+residence	n		residence, residences
+reverse	v		reverse, reversed, reverses, reversing
+shallow	j		shallow, shallower, shallowest
+shipment	n		shipment, shipments
+siren	n		siren, sirens
+soothe	v		soothe, soothed, soothes, soothing
+spank	v		spank, spanked, spanking, spanks
+strict	j		strict, stricter, strictest
+strongly	r		strongly
+superpower	n		superpower, superpowers
+violin	n		violin, violins
+volunteer	j		volunteer
+wake-up	n		wake-up, wake-ups
+mass	j		mass
+scent	n		scent, scents
+grip	n		grip, grips
+recorder	n		recorder, recorders
+acceptance	n		acceptance, acceptances
+acquaintance	n		acquaintance, acquaintances
+acquire	v		acquire, acquired, acquires, acquiring
+alrighty	u		alrighty
+alternative	n		alternative, alternatives
+anxious	j		anxious
+applaud	v		applaud, applauded, applauding, applauds
+baloney	n		baloney
+capacity	n		capacity, capacities
+childish	j		childish
+circle	v		circle, circled, circles, circling
+cola	n		cola, colas
+comment	v		comment, commented, commenting, comments
+detect	v		detect, detected, detecting, detects
+equal	v		equal, equaled, equaling, equals
+exotic	j		exotic
+giggle	v		giggle, giggled, giggles, giggling
+gnome	n		gnome, gnomes
+guidance	n		guidance
+historic	j		historic
+kiddo	n		kiddo, kiddoes, kiddos
+kosher	j		kosher
+limbo	n		limbo, limbos
+marvelous	j		marvelous
+minimum	n		minimum, minima, minimums
+missy	n		missy
+mix	n		mix, mixes
+nauseous	j		nauseous
+nurse	v		nurse, nursed, nurses, nursing
+observation	n		observation, observations
+obstacle	n		obstacle, obstacles
+overlook	v		overlook, overlooked, overlooking, overlooks
+philosophy	n		philosophy, philosophies
+racist	n		racist, racists
+recruit	v		recruit, recruited, recruiting, recruits
+sexuality	n		sexuality
+shenanigan	n		shenanigan, shenanigans
+silk	n		silk, silks
+swipe	v		swipe, swiped, swipes, swiping
+topless	j		topless
+trauma	n		trauma, traumas, traumata
+tunnel	n		tunnel, tunnels
+unemployed	j		unemployed
+unlikely	j		unlikely, unlikelier, unlikeliest
+update	v		update, updated, updates, updating
+verdict	n		verdict, verdicts
+virginity	n		virginity
+vitamin	n		vitamin, vitamins
+whistle	v		whistle, whistled, whistles, whistling
+x-ray	n		X-ray, X-rays
+oral	j		oral
+affairs	n		affairs
+anthem	n		anthem, anthems
+ashtray	n		ashtray, ashtrays
+assist	v		assist, assisted, assisting, assists
+banker	n		banker, bankers
+benefit	v		benefit, benefits, benefiting, benefitting, benefited, benefitted
+cafe	n		cafe, cafes
+caffeine	n		caffeine
+chase	n		chase, chases
+con	n		con, cons
+container	n		container, containers
+convenient	j		convenient
+cord	n		cord, cords
+courthouse	n		courthouse, courthouses
+criticism	n		criticism, criticisms
+curb	n		curb, curbs
+dawg	n		dawg, dawgs
+delight	v		delight, delighted, delighting, delights
+distant	j		distant
+dizzy	j		dizzy, dizzier, dizziest
+dressing	n		dressing, dressings
+erotic	j		erotic
+eyeball	n		eyeball, eyeballs
+facial	j		facial
+flap	v		flap, flapped, flapping, flaps
+freshen	v		freshen, freshened, freshening, freshens
+galaxy	n		galaxy, galaxies
+guardian	n		guardian, guardians
+highlight	n		highlight, highlights
+hoard	v		hoard, hoarded, hoarding, hoards
+hygiene	n		hygiene
+institution	n		institution, institutions
+keeper	n		keeper, keepers
+lettuce	n		lettuce, lettuces
+maiden	n		maiden, maidens
+membership	n		membership, memberships
+mild	j		mild, milder, mildest
+misery	n		misery, miseries
+mistaken	j		mistaken
+mixer	n		mixer, mixers
+parlor	n		parlor, parlors
+pity	v		pity, pitied, pities, pitying
+platter	n		platter, platters
+pointy	j		pointy, pointier, pointiest
+poorly	r		poorly
+population	n		population, populations
+psychology	n		psychology, psychologies
+risky	j		risky, riskier, riskiest
+robber	n		robber, robbers
+runner	n		runner, runners
+runway	n		runway, runways
+scholarship	n		scholarship, scholarships
+slim	j		slim, slimmer, slimmest
+swimsuit	n		swimsuit, swimsuits
+temporary	j		temporary
+tequila	n		tequila, tequilas
+thankful	j		thankful
+triple	j		triple
+urinate	v		urinate, urinated, urinates, urinating
+valid	j		valid
+wing	v		wing, winged, winging, wings
+winning	j		winning
+convict	n		convict, convicts
+crown	n		crown, crowns
+floss	v		floss, flossed, flosses, flossing
+stew	n		stew, stews
+administration	n		administration, administrations
+auction	n		auction, auctions
+billboard	n		billboard, billboards
+bouquet	n		bouquet, bouquets
+bourbon	n		bourbon, bourbons
+brainwash	v		brainwash, brainwashed, brainwashes, brainwashing
+breakdown	n		breakdown, breakdowns
+caramel	n		caramel, caramels
+casting	n		casting, castings
+cease	v		cease, ceased, ceases, ceasing
+cheesy	j		cheesy, cheesier, cheesiest
+chip	v		chip, chipped, chipping, chips
+choir	n		choir, choirs
+cocky	j		cocky, cockier, cockiest
+contraction	n		contraction, contractions
+creator	n		creator, creators
+drain	n		drain, drains
+drip	v		drip, dripped, dripping, drips
+espresso	n		espresso, espressos
+essence	n		essence, essences
+exclamation	n		exclamation, exclamations
+experimental	j		experimental
+faculty	n		faculty, faculties
+female	n		female, females
+finale	n		finale, finales
+flaw	n		flaw, flaws
+gallon	n		gallon, gallons
+gardener	n		gardener, gardeners
+greasy	j		greasy, greasier, greasiest
+guide	v		guide, guided, guides, guiding
+hammock	n		hammock, hammocks
+HIV	abbr		HIV
+hostess	n		hostess, hostesses
+initiative	n		initiative, initiatives
+live	j		live
+liver	n		liver, livers
+loan	n		loan, loans
+mermaid	n		mermaid, mermaids
+military	j		military
+mingle	v		mingle, mingled, mingles, mingling
+moose	n		moose
+mosquito	n		mosquito, mosquitoes, mosquitos
+mural	n		mural, murals
+no-one	fw		no-one
+non	fw		non, non-
+opening	j		opening
+orchestra	n		orchestra, orchestras
+orphanage	n		orphanage, orphanages
+pimple	n		pimple, pimples
+portal	n		portal, portals
+prick	n		prick, pricks
+psychological	j		psychological
+rebuild	v		rebuild, rebuilding, rebuilds, rebuilt
+reckon	v		reckon, reckoned, reckoning, reckons
+recovery	n		recovery, recoveries
+rip-off	n		rip-off, rip-offs
+scare	n		scare, scares
+simulate	v		simulate, simulated, simulates, simulating
+simulation	n		simulation, simulations
+squad	n		squad, squads
+technical	j		technical
+tolerance	n		tolerance, tolerances
+tribute	n		tribute, tributes
+vice	j		vice
+vile	j		vile, viler, vilest
+wilderness	n		wilderness, wildernesses
+worm	n		worm, worms
+trigger	n		trigger, triggers
+calf	n		calf, calves
+scoop	v		scoop, scooped, scooping, scoops
+accomplishment	n		accomplishment, accomplishments
+admission	n		admission, admissions
+age	v		age, aged, ages, aging
+beside	fw		beside
+blame	n		blame, blames
+cabbage	n		cabbage, cabbages
+cocaine	n		cocaine
+colorful	j		colorful
+controversial	j		controversial
+courtroom	n		courtroom, courtrooms
+crispy	j		crispy, crispier, crispiest
+delay	v		delay, delayed, delaying, delays
+domestic	j		domestic
+eastern	j		eastern, easternmost
+elsewhere	r		elsewhere
+ex-husband	n		ex-husband, ex-husbands
+exaggerate	v		exaggerate, exaggerated, exaggerates, exaggerating
+exercise	v		exercise, exercised, exercises, exercising
+father-in-law	n		father-in-law, father-in-laws
+feces	n		feces
+formula	n		formula, formulae, formulas
+freeway	n		freeway, freeways
+grade	v		grade, graded, grades, grading
+grownup	n		grownup, grownups
+hallelujah	u		hallelujah
+hostile	j		hostile
+hurtful	j		hurtful
+industrial	j		industrial
+intern	n		intern, interns
+ironically	r		ironically
+irrelevant	j		irrelevant
+isolate	v		isolate, isolated, isolates, isolating
+knot	n		knot, knots
+landlord	n		landlord, landlords
+leadership	n		leadership, leaderships
+majesty	n		majesty, majesties
+merge	v		merge, merged, merges, merging
+monologue	n		monologue, monolog, monologs, monologues
+nine thirty	m		nine thirty
+orgy	n		orgy, orgies
+overdue	j		overdue
+postpone	v		postpone, postponed, postpones, postponing
+rag	n		rag, rags
+registration	n		registration, registrations
+rhythm	n		rhythm, rhythms
+screwdriver	n		screwdriver, screwdrivers
+scuba	n		scuba, scubas
+selection	n		selection, selections
+shell	n		shell, shells
+sincerely	r		sincerely
+sitter	n		sitter, sitters
+startle	v		startle, startled, startles, startling
+stripe	n		stripe, stripes
+stroller	n		stroller, strollers
+stud	n		stud, studs
+subscription	n		subscription, subscriptions
+sunrise	n		sunrise, sunrises
+toupee	n		toupee, toupees
+unconscious	j		unconscious
+underestimate	v		underestimate, underestimated, underestimates, underestimating
+unique	j		unique, uniquer, uniquest
+various	j		various
+vein	n		vein, veins
+weep	v		weep, weeping, weeps, wept
+whiskey	n		whiskey, whiskeys, whiskies
+witty	j		witty, wittier, wittiest
+worry	n		worry, worries
+memorial	n		memorial, memorials
+permit	n		permit, permits
